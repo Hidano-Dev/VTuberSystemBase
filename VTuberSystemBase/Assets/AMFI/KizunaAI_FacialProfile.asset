@@ -43,34 +43,36 @@ MonoBehaviour:
       optionsJson: 
     layerOverrideMask: []
   _expressions:
+  - id: neutral
+    name: Neutral
+    layer: emotion
+    isGaze: 0
+    animationClip: {fileID: 7400000, guid: 6364373270dbc9a41a76278365525bad, type: 2}
+    transitionDuration: 0.1
+    transitionCurve:
+      type: 0
+      keys: []
+    blendShapeValues: []
+    layerOverrideMask:
+    - emotion
+    cachedSnapshot:
+      transitionDuration: 0.1
+      transitionCurvePreset: Linear
+      blendShapes: []
+      bones: []
+      rendererPaths: []
+      overlays: []
+    overlays: []
   - id: joy
     name: Joy
     layer: emotion
     isGaze: 0
-    animationClip: {fileID: 0}
+    animationClip: {fileID: 7400000, guid: 9eefc0a40f42c59449f09570a5ca92a3, type: 2}
     transitionDuration: 0.1
     transitionCurve:
       type: 0
       keys: []
-    blendShapeValues:
-    - name: facial_bs.eye_close_geo_L
-      value: 1
-      renderer: 
-    - name: facial_bs.eye_close_geo_R
-      value: 1
-      renderer: 
-    - name: facial_bs.mouth_upCorner_geo_L
-      value: 1
-      renderer: 
-    - name: facial_bs.mouth_upCorner_geo_R
-      value: 1
-      renderer: 
-    - name: facial_bs.brow_laugh_geo_L
-      value: 1
-      renderer: 
-    - name: facial_bs.brow_laugh_geo_R
-      value: 1
-      renderer: 
+    blendShapeValues: []
     layerOverrideMask:
     - emotion
     cachedSnapshot:
@@ -78,105 +80,37 @@ MonoBehaviour:
       transitionCurvePreset: Linear
       blendShapes:
       - rendererPath: 
-        name: facial_bs.eye_close_geo_L
+        name: facial_bs.eye_wink_geo_L
         value: 1
       - rendererPath: 
-        name: facial_bs.eye_close_geo_R
+        name: facial_bs.eye_wink_geo_R
         value: 1
       - rendererPath: 
-        name: facial_bs.mouth_upCorner_geo_L
-        value: 1
+        name: facial_bs.mouth_a_geo_C
+        value: 0.6146789
       - rendererPath: 
-        name: facial_bs.mouth_upCorner_geo_R
-        value: 1
+        name: facial_bs.mouth_small_geo_C
+        value: 0.6513761
       - rendererPath: 
         name: facial_bs.brow_laugh_geo_L
-        value: 1
+        value: 0.6238532
       - rendererPath: 
         name: facial_bs.brow_laugh_geo_R
-        value: 1
+        value: 0.6238532
       bones: []
       rendererPaths: []
       overlays: []
-    overlays:
-    - slot: a
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
-    - slot: i
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
-    - slot: u
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
-    - slot: e
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
-    - slot: o
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
-  - id: anger
-    name: Anger
+    overlays: []
+  - id: angry
+    name: Angry
     layer: emotion
     isGaze: 0
-    animationClip: {fileID: 0}
+    animationClip: {fileID: 7400000, guid: d03bf5d6ed669c1428b6f269ced0768e, type: 2}
     transitionDuration: 0.1
     transitionCurve:
       type: 0
       keys: []
-    blendShapeValues:
-    - name: facial_bs.brow_angry_geo_L
-      value: 1
-      renderer: 
-    - name: facial_bs.brow_angry_geo_R
-      value: 1
-      renderer: 
-    - name: facial_bs.eye_angry_geo_L
-      value: 1
-      renderer: 
-    - name: facial_bs.eye_angry_geo_R
-      value: 1
-      renderer: 
-    - name: facial_bs.mouth_discontent_geo_L
-      value: 0.7
-      renderer: 
-    - name: facial_bs.mouth_discontent_geo_R
-      value: 0.7
-      renderer: 
+    blendShapeValues: []
     layerOverrideMask:
     - emotion
     cachedSnapshot:
@@ -184,102 +118,55 @@ MonoBehaviour:
       transitionCurvePreset: Linear
       blendShapes:
       - rendererPath: 
-        name: facial_bs.brow_angry_geo_L
-        value: 1
+        name: facial_bs.eye_sad_geo_L
+        value: 0.13333334
       - rendererPath: 
-        name: facial_bs.brow_angry_geo_R
-        value: 1
+        name: facial_bs.eye_sad_geo_R
+        value: 0.13333334
       - rendererPath: 
         name: facial_bs.eye_angry_geo_L
-        value: 1
+        value: 0.11111112
       - rendererPath: 
         name: facial_bs.eye_angry_geo_R
+        value: 0.11111112
+      - rendererPath: 
+        name: facial_bs.eye_downcast_geo_L
+        value: 0.6577778
+      - rendererPath: 
+        name: facial_bs.eye_downcast_geo_R
+        value: 0.6577778
+      - rendererPath: 
+        name: facial_bs.mouth_small_geo_C
+        value: 0.48
+      - rendererPath: 
+        name: facial_bs.mouth_serious_geo_C
         value: 1
       - rendererPath: 
-        name: facial_bs.mouth_discontent_geo_L
-        value: 0.7
+        name: facial_bs.brow_angry_geo_L
+        value: 0.58715594
       - rendererPath: 
-        name: facial_bs.mouth_discontent_geo_R
-        value: 0.7
+        name: facial_bs.brow_angry_geo_R
+        value: 0.58715594
+      - rendererPath: 
+        name: facial_bs.brow_down_geo_L
+        value: 0.123853214
+      - rendererPath: 
+        name: facial_bs.brow_down_geo_R
+        value: 0.123853214
       bones: []
       rendererPaths: []
       overlays: []
-    overlays:
-    - slot: a
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
-    - slot: i
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
-    - slot: u
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
-    - slot: e
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
-    - slot: o
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
+    overlays: []
   - id: sorrow
     name: Sorrow
     layer: emotion
     isGaze: 0
-    animationClip: {fileID: 0}
+    animationClip: {fileID: 7400000, guid: 6240db15c71402e4481422c87dc4efa5, type: 2}
     transitionDuration: 0.1
     transitionCurve:
       type: 0
       keys: []
-    blendShapeValues:
-    - name: facial_bs.brow_troubled_geo_L
-      value: 1
-      renderer: 
-    - name: facial_bs.brow_troubled_geo_R
-      value: 1
-      renderer: 
-    - name: facial_bs.eye_sad_geo_L
-      value: 1
-      renderer: 
-    - name: facial_bs.eye_sad_geo_R
-      value: 1
-      renderer: 
-    - name: facial_bs.mouth_down_geo_C
-      value: 0.6
-      renderer: 
+    blendShapeValues: []
     layerOverrideMask:
     - emotion
     cachedSnapshot:
@@ -287,99 +174,99 @@ MonoBehaviour:
       transitionCurvePreset: Linear
       blendShapes:
       - rendererPath: 
-        name: facial_bs.brow_troubled_geo_L
-        value: 1
-      - rendererPath: 
-        name: facial_bs.brow_troubled_geo_R
-        value: 1
-      - rendererPath: 
         name: facial_bs.eye_sad_geo_L
-        value: 1
+        value: 0.32
       - rendererPath: 
         name: facial_bs.eye_sad_geo_R
-        value: 1
+        value: 0.32
+      - rendererPath: 
+        name: facial_bs.eye_downcast_geo_L
+        value: 0.27555555
+      - rendererPath: 
+        name: facial_bs.eye_downcast_geo_R
+        value: 0.27555555
+      - rendererPath: 
+        name: facial_bs.mouth_small_geo_C
+        value: 0.46222222
+      - rendererPath: 
+        name: facial_bs.mouth_serious_geo_C
+        value: 0.9155556
+      - rendererPath: 
+        name: facial_bs.mouth_discontent_geo_L
+        value: 0.27555555
+      - rendererPath: 
+        name: facial_bs.mouth_discontent_geo_R
+        value: 0.27555555
+      - rendererPath: 
+        name: facial_bs.mouth_up_geo_C
+        value: 0.48
       - rendererPath: 
         name: facial_bs.mouth_down_geo_C
-        value: 0.6
+        value: 0.3288889
+      - rendererPath: 
+        name: facial_bs.brow_troubled_geo_L
+        value: 0.95555556
+      - rendererPath: 
+        name: facial_bs.brow_troubled_geo_R
+        value: 0.95555556
       bones: []
       rendererPaths: []
       overlays: []
-    overlays:
-    - slot: a
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
-    - slot: i
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
-    - slot: u
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
-    - slot: e
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
-    - slot: o
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
-  - id: surprise
-    name: Surprise
+    overlays: []
+  - id: fun
+    name: Fun
     layer: emotion
     isGaze: 0
-    animationClip: {fileID: 0}
+    animationClip: {fileID: 7400000, guid: 49040b18a91935e4a898b2b96fde6b35, type: 2}
     transitionDuration: 0.1
     transitionCurve:
       type: 0
       keys: []
-    blendShapeValues:
-    - name: facial_bs.eye_surprise_geo_L
-      value: 1
-      renderer: 
-    - name: facial_bs.eye_surprise_geo_R
-      value: 1
-      renderer: 
-    - name: facial_bs.brow_surprise_geo_L
-      value: 1
-      renderer: 
-    - name: facial_bs.brow_surprise_geo_R
-      value: 1
-      renderer: 
-    - name: facial_bs.mouth_surprise_geo_C
-      value: 1
-      renderer: 
+    blendShapeValues: []
+    layerOverrideMask:
+    - emotion
+    cachedSnapshot:
+      transitionDuration: 0.1
+      transitionCurvePreset: Linear
+      blendShapes:
+      - rendererPath: 
+        name: facial_bs.eye_sad_geo_L
+        value: 0.23853211
+      - rendererPath: 
+        name: facial_bs.eye_sad_geo_R
+        value: 0.23853211
+      - rendererPath: 
+        name: facial_bs.mouth_upCorner_geo_L
+        value: 0.74666667
+      - rendererPath: 
+        name: facial_bs.mouth_upCorner_geo_R
+        value: 0.74666667
+      - rendererPath: 
+        name: facial_bs.mouth_pullCorner_geo_L
+        value: 0.49812734
+      - rendererPath: 
+        name: facial_bs.mouth_pullCorner_geo_R
+        value: 0.49812734
+      - rendererPath: 
+        name: facial_bs.brow_laugh_geo_L
+        value: 0.45318353
+      - rendererPath: 
+        name: facial_bs.brow_laugh_geo_R
+        value: 0.45318353
+      bones: []
+      rendererPaths: []
+      overlays: []
+    overlays: []
+  - id: surprised
+    name: Surprised
+    layer: emotion
+    isGaze: 0
+    animationClip: {fileID: 7400000, guid: 873035ef6f31e18499d1d000b624ebc5, type: 2}
+    transitionDuration: 0.1
+    transitionCurve:
+      type: 0
+      keys: []
+    blendShapeValues: []
     layerOverrideMask:
     - emotion
     cachedSnapshot:
@@ -388,180 +275,39 @@ MonoBehaviour:
       blendShapes:
       - rendererPath: 
         name: facial_bs.eye_surprise_geo_L
-        value: 1
+        value: 0.8027523
       - rendererPath: 
         name: facial_bs.eye_surprise_geo_R
-        value: 1
+        value: 0.8027523
       - rendererPath: 
-        name: facial_bs.brow_surprise_geo_L
-        value: 1
+        name: facial_bs.mouth_a_geo_C
+        value: 0.16055046
       - rendererPath: 
-        name: facial_bs.brow_surprise_geo_R
-        value: 1
+        name: facial_bs.mouth_small_geo_C
+        value: 0.6844444
       - rendererPath: 
         name: facial_bs.mouth_surprise_geo_C
-        value: 1
+        value: 0.7111111
+      - rendererPath: 
+        name: facial_bs.brow_surprise_geo_L
+        value: 0.8899082
+      - rendererPath: 
+        name: facial_bs.brow_surprise_geo_R
+        value: 0.8899082
       bones: []
       rendererPaths: []
       overlays: []
-    overlays:
-    - slot: a
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
-    - slot: i
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
-    - slot: u
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
-    - slot: e
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
-    - slot: o
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
-  - id: fun
-    name: Fun
-    layer: emotion
-    isGaze: 0
-    animationClip: {fileID: 0}
-    transitionDuration: 0.1
-    transitionCurve:
-      type: 0
-      keys: []
-    blendShapeValues:
-    - name: facial_bs.mouth_upCorner_geo_L
-      value: 1
-      renderer: 
-    - name: facial_bs.mouth_upCorner_geo_R
-      value: 1
-      renderer: 
-    - name: facial_bs.brow_up_geo_L
-      value: 0.5
-      renderer: 
-    - name: facial_bs.brow_up_geo_R
-      value: 0.5
-      renderer: 
-    layerOverrideMask:
-    - emotion
-    cachedSnapshot:
-      transitionDuration: 0.1
-      transitionCurvePreset: Linear
-      blendShapes:
-      - rendererPath: 
-        name: facial_bs.mouth_upCorner_geo_L
-        value: 1
-      - rendererPath: 
-        name: facial_bs.mouth_upCorner_geo_R
-        value: 1
-      - rendererPath: 
-        name: facial_bs.brow_up_geo_L
-        value: 0.5
-      - rendererPath: 
-        name: facial_bs.brow_up_geo_R
-        value: 0.5
-      bones: []
-      rendererPaths: []
-      overlays: []
-    overlays:
-    - slot: a
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
-    - slot: i
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
-    - slot: u
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
-    - slot: e
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
-    - slot: o
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
+    overlays: []
   - id: lip_a
     name: Lip A
     layer: lipsync
     isGaze: 0
-    animationClip: {fileID: 0}
+    animationClip: {fileID: 7400000, guid: c237b6bdc1453974fb412a8cfb8b3392, type: 2}
     transitionDuration: 0.1
     transitionCurve:
       type: 0
       keys: []
-    blendShapeValues:
-    - name: facial_bs.mouth_a_geo_C
-      value: 1
-      renderer: 
+    blendShapeValues: []
     layerOverrideMask: []
     cachedSnapshot:
       transitionDuration: 0.1
@@ -569,74 +315,24 @@ MonoBehaviour:
       blendShapes:
       - rendererPath: 
         name: facial_bs.mouth_a_geo_C
-        value: 1
+        value: 0.6805556
+      - rendererPath: 
+        name: facial_bs.mouth_small_geo_C
+        value: 0.7844037
       bones: []
       rendererPaths: []
       overlays: []
-    overlays:
-    - slot: a
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
-    - slot: i
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
-    - slot: u
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
-    - slot: e
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
-    - slot: o
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
+    overlays: []
   - id: lip_i
     name: Lip I
     layer: lipsync
     isGaze: 0
-    animationClip: {fileID: 0}
+    animationClip: {fileID: 7400000, guid: 219f1783694c95a4f89fd86c142443a8, type: 2}
     transitionDuration: 0.1
     transitionCurve:
       type: 0
       keys: []
-    blendShapeValues:
-    - name: facial_bs.mouth_i_geo_C
-      value: 1
-      renderer: 
+    blendShapeValues: []
     layerOverrideMask: []
     cachedSnapshot:
       transitionDuration: 0.1
@@ -644,74 +340,30 @@ MonoBehaviour:
       blendShapes:
       - rendererPath: 
         name: facial_bs.mouth_i_geo_C
-        value: 1
+        value: 0.7477065
+      - rendererPath: 
+        name: facial_bs.mouth_small_geo_C
+        value: 0.5
+      - rendererPath: 
+        name: facial_bs.mouth_discontent_geo_L
+        value: 0.32568806
+      - rendererPath: 
+        name: facial_bs.mouth_discontent_geo_R
+        value: 0.32568806
       bones: []
       rendererPaths: []
       overlays: []
-    overlays:
-    - slot: a
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
-    - slot: i
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
-    - slot: u
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
-    - slot: e
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
-    - slot: o
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
+    overlays: []
   - id: lip_u
     name: Lip U
     layer: lipsync
     isGaze: 0
-    animationClip: {fileID: 0}
+    animationClip: {fileID: 7400000, guid: 05346f018a66e1246a883aa0714dc814, type: 2}
     transitionDuration: 0.1
     transitionCurve:
       type: 0
       keys: []
-    blendShapeValues:
-    - name: facial_bs.mouth_u_geo_C
-      value: 1
-      renderer: 
+    blendShapeValues: []
     layerOverrideMask: []
     cachedSnapshot:
       transitionDuration: 0.1
@@ -719,74 +371,36 @@ MonoBehaviour:
       blendShapes:
       - rendererPath: 
         name: facial_bs.mouth_u_geo_C
-        value: 1
+        value: 0.70642203
+      - rendererPath: 
+        name: facial_bs.mouth_o_geo_C
+        value: 0.075555556
+      - rendererPath: 
+        name: facial_bs.mouth_oh_geo_C
+        value: 0.14222223
+      - rendererPath: 
+        name: facial_bs.mouth_small_geo_C
+        value: 0.3440367
+      - rendererPath: 
+        name: facial_bs.mouth_pullCorner_geo_L
+        value: 0.29777777
+      - rendererPath: 
+        name: facial_bs.mouth_pullCorner_geo_R
+        value: 0.29777777
       bones: []
       rendererPaths: []
       overlays: []
-    overlays:
-    - slot: a
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
-    - slot: i
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
-    - slot: u
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
-    - slot: e
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
-    - slot: o
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
+    overlays: []
   - id: lip_e
     name: Lip E
     layer: lipsync
     isGaze: 0
-    animationClip: {fileID: 0}
+    animationClip: {fileID: 7400000, guid: 4fdea7e81229302478723d6d2b7e9e59, type: 2}
     transitionDuration: 0.1
     transitionCurve:
       type: 0
       keys: []
-    blendShapeValues:
-    - name: facial_bs.mouth_e_geo_C
-      value: 1
-      renderer: 
+    blendShapeValues: []
     layerOverrideMask: []
     cachedSnapshot:
       transitionDuration: 0.1
@@ -794,74 +408,30 @@ MonoBehaviour:
       blendShapes:
       - rendererPath: 
         name: facial_bs.mouth_e_geo_C
-        value: 1
+        value: 0.79816514
+      - rendererPath: 
+        name: facial_bs.mouth_small_geo_C
+        value: 0.69266057
+      - rendererPath: 
+        name: facial_bs.mouth_discontent_geo_L
+        value: 0.44
+      - rendererPath: 
+        name: facial_bs.mouth_discontent_geo_R
+        value: 0.44
       bones: []
       rendererPaths: []
       overlays: []
-    overlays:
-    - slot: a
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
-    - slot: i
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
-    - slot: u
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
-    - slot: e
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
-    - slot: o
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
+    overlays: []
   - id: lip_o
     name: Lip O
     layer: lipsync
     isGaze: 0
-    animationClip: {fileID: 0}
+    animationClip: {fileID: 7400000, guid: 8463a4048f9ba81488067946abbfb4cf, type: 2}
     transitionDuration: 0.1
     transitionCurve:
       type: 0
       keys: []
-    blendShapeValues:
-    - name: facial_bs.mouth_o_geo_C
-      value: 1
-      renderer: 
+    blendShapeValues: []
     layerOverrideMask: []
     cachedSnapshot:
       transitionDuration: 0.1
@@ -869,61 +439,14 @@ MonoBehaviour:
       blendShapes:
       - rendererPath: 
         name: facial_bs.mouth_o_geo_C
-        value: 1
+        value: 0.61926603
+      - rendererPath: 
+        name: facial_bs.mouth_small_geo_C
+        value: 0.47247708
       bones: []
       rendererPaths: []
       overlays: []
-    overlays:
-    - slot: a
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
-    - slot: i
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
-    - slot: u
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
-    - slot: e
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
-    - slot: o
-      suppress: 0
-      animationClip: {fileID: 0}
-      cachedSnapshot:
-        transitionDuration: 0.06666667
-        transitionCurvePreset: Linear
-        blendShapes: []
-        bones: []
-        rendererPaths: []
-        overlays: []
+    overlays: []
   _baseExpression:
     animationClip: {fileID: 0}
     cachedSnapshot:
@@ -943,19 +466,28 @@ MonoBehaviour:
   - o
   _defaultOverlays: []
   _adapterBindings:
-  - rid: 6182672660740440182
-  - rid: 6182672660740440183
-  _referenceModel: {fileID: 0}
+  - rid: 6182672660740440191
+  - rid: 6182672660740440192
+  _referenceModel: {fileID: -1728013695380148634, guid: c5d94ab680f3cf54daa4312fa4907cf6, type: 3}
   references:
     version: 2
     RefIds:
-    - rid: 6182672660740440182
+    - rid: 6182672660740440191
       type: {class: InputSystemAdapterBinding, ns: Hidano.FacialControl.Adapters.AdapterBindings.InputSystem, asm: Hidano.FacialControl.InputSystem}
       data:
         Slug: input
         _inputActionAsset: {fileID: -944628639613478452, guid: ad9ee5e16d71ccc4ba4b60817530f0ce, type: 3}
         _actionMapName: Expression
         _expressionBindings:
+        - bindingMode: 0
+          actionName: neutral
+          useDistinctLeftRight: 0
+          actionNameLeft: 
+          actionNameRight: 
+          expressionId: neutral
+          triggerMode: 1
+          overlaySlot: 
+          overlayTargetLayer: overlay
         - bindingMode: 0
           actionName: joy
           useDistinctLeftRight: 0
@@ -966,11 +498,11 @@ MonoBehaviour:
           overlaySlot: 
           overlayTargetLayer: overlay
         - bindingMode: 0
-          actionName: anger
+          actionName: angry
           useDistinctLeftRight: 0
           actionNameLeft: 
           actionNameRight: 
-          expressionId: anger
+          expressionId: angry
           triggerMode: 1
           overlaySlot: 
           overlayTargetLayer: overlay
@@ -984,15 +516,6 @@ MonoBehaviour:
           overlaySlot: 
           overlayTargetLayer: overlay
         - bindingMode: 0
-          actionName: surprise
-          useDistinctLeftRight: 0
-          actionNameLeft: 
-          actionNameRight: 
-          expressionId: surprise
-          triggerMode: 1
-          overlaySlot: 
-          overlayTargetLayer: overlay
-        - bindingMode: 0
           actionName: fun
           useDistinctLeftRight: 0
           actionNameLeft: 
@@ -1001,44 +524,53 @@ MonoBehaviour:
           triggerMode: 1
           overlaySlot: 
           overlayTargetLayer: overlay
-    - rid: 6182672660740440183
+        - bindingMode: 0
+          actionName: surprised
+          useDistinctLeftRight: 0
+          actionNameLeft: 
+          actionNameRight: 
+          expressionId: surprised
+          triggerMode: 1
+          overlaySlot: 
+          overlayTargetLayer: overlay
+    - rid: 6182672660740440192
       type: {class: ULipSyncAdapterBinding, ns: Hidano.FacialControl.LipSync.Adapters, asm: Hidano.FacialControl.LipSync}
       data:
         Slug: ulipsync
         _analyzerProfile: {fileID: 0}
         _phonemeEntries:
-        - rid: 6182672660740440184
-        - rid: 6182672660740440185
-        - rid: 6182672660740440186
-        - rid: 6182672660740440187
-        - rid: 6182672660740440188
+        - rid: 6182672660740440193
+        - rid: 6182672660740440194
+        - rid: 6182672660740440195
+        - rid: 6182672660740440196
+        - rid: 6182672660740440197
         _targetMeshHint: 
         _maxWeightScale: 1
-    - rid: 6182672660740440184
+    - rid: 6182672660740440193
       type: {class: ExpressionPhonemeEntry, ns: Hidano.FacialControl.LipSync.Adapters.PhonemeEntries, asm: Hidano.FacialControl.LipSync}
       data:
         PhonemeId: A
         MaxWeight: 100
         _expressionId: lip_a
-    - rid: 6182672660740440185
+    - rid: 6182672660740440194
       type: {class: ExpressionPhonemeEntry, ns: Hidano.FacialControl.LipSync.Adapters.PhonemeEntries, asm: Hidano.FacialControl.LipSync}
       data:
         PhonemeId: I
         MaxWeight: 100
         _expressionId: lip_i
-    - rid: 6182672660740440186
+    - rid: 6182672660740440195
       type: {class: ExpressionPhonemeEntry, ns: Hidano.FacialControl.LipSync.Adapters.PhonemeEntries, asm: Hidano.FacialControl.LipSync}
       data:
         PhonemeId: U
         MaxWeight: 100
         _expressionId: lip_u
-    - rid: 6182672660740440187
+    - rid: 6182672660740440196
       type: {class: ExpressionPhonemeEntry, ns: Hidano.FacialControl.LipSync.Adapters.PhonemeEntries, asm: Hidano.FacialControl.LipSync}
       data:
         PhonemeId: E
         MaxWeight: 100
         _expressionId: lip_e
-    - rid: 6182672660740440188
+    - rid: 6182672660740440197
       type: {class: ExpressionPhonemeEntry, ns: Hidano.FacialControl.LipSync.Adapters.PhonemeEntries, asm: Hidano.FacialControl.LipSync}
       data:
         PhonemeId: O

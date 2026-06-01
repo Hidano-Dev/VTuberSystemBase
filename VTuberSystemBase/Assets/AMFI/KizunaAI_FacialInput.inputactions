@@ -4,21 +4,30 @@
     "maps": [
         {
             "name": "Expression",
-            "id": "a554bf6c-bbc8-40f0-8ea8-99557c466511",
+            "id": "e33ac445-857a-4ccd-a561-6051de6ec67f",
             "actions": [
                 {
-                    "name": "joy",
+                    "name": "neutral",
                     "type": "Button",
-                    "id": "b421ca81-c20f-4f73-b673-2c696cea2378",
+                    "id": "905adb32-120b-40b0-ad22-c3d9a1ff3dcb",
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": false
                 },
                 {
-                    "name": "anger",
+                    "name": "joy",
                     "type": "Button",
-                    "id": "a43aeffc-d744-4826-ab3c-0653a5b711d7",
+                    "id": "4f281f5c-b437-4cde-bd82-429d7c85247d",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "angry",
+                    "type": "Button",
+                    "id": "5bd9def1-6d17-4fdb-95bf-8d2b35a26d0c",
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
@@ -27,16 +36,7 @@
                 {
                     "name": "sorrow",
                     "type": "Button",
-                    "id": "bf5c786e-19ac-4f19-a8ac-83664405e828",
-                    "expectedControlType": "",
-                    "processors": "",
-                    "interactions": "",
-                    "initialStateCheck": false
-                },
-                {
-                    "name": "surprise",
-                    "type": "Button",
-                    "id": "778f9854-7ba6-4a99-86fe-384749cc6b1a",
+                    "id": "681ab1dc-ce19-483f-8221-1d8f0121de1b",
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
@@ -45,7 +45,16 @@
                 {
                     "name": "fun",
                     "type": "Button",
-                    "id": "3a5caee2-f9ec-4ae2-8da0-347cbd4e6766",
+                    "id": "bfdbdeb2-f6aa-463e-9da9-bd488e86353e",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "surprised",
+                    "type": "Button",
+                    "id": "1c1ce1df-2008-4b18-a8bc-1230b73a94d1",
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
@@ -55,7 +64,18 @@
             "bindings": [
                 {
                     "name": "",
-                    "id": "35afa995-f872-4d1e-80af-dfb803b5ecc1",
+                    "id": "d1b39c85-aa29-45ae-b40a-db98a41bf689",
+                    "path": "<Keyboard>/n",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "neutral",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "f9de241a-2d65-4ad8-8718-30fa0c43ee65",
                     "path": "<Keyboard>/j",
                     "interactions": "",
                     "processors": "",
@@ -66,18 +86,18 @@
                 },
                 {
                     "name": "",
-                    "id": "859fc9ec-2c11-45bd-81e7-f31b45a0a006",
+                    "id": "083e3276-01de-46a0-8aa1-8b3aa928ccca",
                     "path": "<Keyboard>/k",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
-                    "action": "anger",
+                    "action": "angry",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
                 {
                     "name": "",
-                    "id": "6107491c-a03c-42f8-98f5-3d892e59ba15",
+                    "id": "9c5fa71b-e519-49c8-bee4-bfd5a2845357",
                     "path": "<Keyboard>/l",
                     "interactions": "",
                     "processors": "",
@@ -88,23 +108,23 @@
                 },
                 {
                     "name": "",
-                    "id": "0a20046d-8542-4e79-8bf8-99a9ab55d4bc",
-                    "path": "<Keyboard>/u",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "surprise",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "b709502c-0023-42e6-afa2-627e781a9b4d",
+                    "id": "2458b263-0d62-49be-bb26-14e3ebaec47b",
                     "path": "<Keyboard>/i",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
                     "action": "fun",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "43ae50f1-e9ba-43e0-a4b8-3ee898083925",
+                    "path": "<Keyboard>/u",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "surprised",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }
