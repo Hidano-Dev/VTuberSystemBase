@@ -7,7 +7,7 @@ avatar-mocap-facial-integration の **Phase 2（FacialControl 演者自走表情
 - **VRM 切り分け（HANDOVER 最優先項目）に決着**: FacialControl は BlendShape 名駆動で **VRM でも計算は完全に正しい**（FBX 専用ではない）。表情が出なかった真因は **UniVRM10 `Vrm10Instance` が LateUpdate で expression を BlendShape に適用し、FacialController の出力を毎フレーム 0 上書き**していたこと。
 - **非破壊修正を実装**: `FacialControllerAttacher.RelaxVrmExpressionOverwrite`（reflection で `Vrm10Instance.UpdateType=Update`）。VRM の springBone(髪揺れ)/lookAt は Update で維持しつつ FacialController の LateUpdate 書込みを最後に勝たせる。UniVRM へ hard 依存しない（FBX には no-op）。
 - **`_enableFacial` 配線を実装**: `IntegratedDemoBootstrap` に `_amfiEnableFacial` SerializeField 追加 + `ConfigureDependencies(enableFacial:)` 配線。
-- **タスク 11.1 完了**: `Assets/AMFI/KizunaAI_FacialProfile.asset` 作成（emotion=LastWins: joy/anger/sorrow/surprise/fun、lipsync=Blend: lip_a/i/u/e/o、`facial_bs.*` 名）+ `Assets/AMFI/KizunaAI_FacialInput.asset`（InputActionAsset、Expression ActionMap: J/K/L/U/I）。catalog `_facialProfile` に割当済。
+- **タスク 11.1 完了**: `Assets/AMFI/KizunaAI_FacialProfile.asset` 作成（emotion=LastWins: joy/anger/sorrow/surprise/fun、lipsync=Blend: lip_a/i/u/e/o、`facial_bs.*` 名）+ `Assets/AMFI/KizunaAI_FacialInput.inputactions`（InputActionAsset、Expression ActionMap: J/K/L/U/I）。catalog `_facialProfile` に割当済。
 - **タスク 11.2 を InputSystem 経路で実機検証完了**: `_amfiEnableFacial` ON で Play → FacialController が KizunaAI VRM に attach・IsInitialized=True。キーボード **J=joy / K=anger** で表情が LastWins 切替（joy: 閉じ目+口角上げ+笑い眉=100、K で joy→0・anger→100）を Scene ビューで視覚確認。
 - tasks.md の 11/11.1/11.2 を `[x]` に更新。`uloop compile` エラー 0。
 
@@ -16,7 +16,7 @@ avatar-mocap-facial-integration の **Phase 2（FacialControl 演者自走表情
 - **FacialCharacterProfileSO の罠**: SO の `_expressions[].cachedSnapshot` は Unity が null 保存できず空インスタンス化する → `FacialCharacterProfileConverter` が `cachedSnapshot != null` で空 snapshot を優先し `blendShapeValues` を無視 → 全 expression bsCount=0。**`cachedSnapshot.blendShapes` を `blendShapeValues`（0〜1 スケール、内部で×100）から populate して回避**（実施済）。
 - **実行順での解決は不可**: `MonoImporter.SetExecutionOrder` は package スクリプト（読取専用 meta）に永続しない（set 後も 0）。→ UpdateType 方式を採用。
 - **レジストリ登録キー**: `Register(slug, sub)` → `{slug}:{sub}`、`Register(slug)` → `{slug}`。InputSystem trigger sink は slug `input`（emotion 層の inputSource `input` と一致）、uLipSync の phoneme overlay は `ulipsync:a..o`（lipsync 層の inputSource と一致）。
-- SO/InputActions 作成・wiring は `uloop execute-dynamic-code` で実施（型は dynamic-code から参照可、SerializeReference も `AssetDatabase.CreateAsset` で正しくシリアライズ）。
+- SO/InputActions 作成・wiring は `uloop execute-dynamic-code` で実施（型は dynamic-code から参照可、SerializeReference も `AssetDatabase.CreateAsset` で正しくシリアライズ）。**InputActionAsset は必ず `.inputactions` 拡張子で作る**こと（`.asset` で `CreateAsset` するとデータは有効でも Inspector に Input Actions エディタが出ず空表示になる）。`.inputactions` は JSON テキスト=`asset.ToJson()` の内容を書き出して `ImportAsset`。`AssetDatabase.DeleteAsset` は execute-dynamic-code で禁止 → 旧ファイルは PowerShell `Remove-Item` で `.asset`+`.meta` を削除。
 - アバター実体は **Scene ビュー**で確認（Game ビュー=オペレータ UI、メイン出力は RT→Spout）。`uloop screenshot --capture-mode rendering` は空配列が出るので `--window-name Scene` を使用。Scene カメラは `SceneView.lastActiveSceneView.LookAt(headPos, ...)` で頭部にフレーミング。
 
 ## ◯ 次にやること（優先度順）
@@ -40,7 +40,7 @@ avatar-mocap-facial-integration の **Phase 2（FacialControl 演者自走表情
 
 ### 検証用アセット（今回作成）
 - `Assets/AMFI/KizunaAI_FacialProfile.asset`（FacialCharacterProfileSO）
-- `Assets/AMFI/KizunaAI_FacialInput.asset`（InputActionAsset）
+- `Assets/AMFI/KizunaAI_FacialInput.inputactions`（InputActionAsset。`.asset` ではなく `.inputactions` で作ること=Inspector に Action エディタを出すため）
 - `Assets/AMFI/KizunaAI_AvatarCatalog.asset`（`_facialProfile` に上記 Profile 割当済）
 - MainDemo シーン `IntegratedDemoRoot`: `_amfiEnableFacial=true`、`_amfiAvatarCatalog`/seed `slot-01→kizuna-ai-kamatte` 設定・保存済
 

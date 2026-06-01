@@ -1,0 +1,115 @@
+{
+    "version": 1,
+    "name": "KizunaAI_FacialInput",
+    "maps": [
+        {
+            "name": "Expression",
+            "id": "a554bf6c-bbc8-40f0-8ea8-99557c466511",
+            "actions": [
+                {
+                    "name": "joy",
+                    "type": "Button",
+                    "id": "b421ca81-c20f-4f73-b673-2c696cea2378",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "anger",
+                    "type": "Button",
+                    "id": "a43aeffc-d744-4826-ab3c-0653a5b711d7",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "sorrow",
+                    "type": "Button",
+                    "id": "bf5c786e-19ac-4f19-a8ac-83664405e828",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "surprise",
+                    "type": "Button",
+                    "id": "778f9854-7ba6-4a99-86fe-384749cc6b1a",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "fun",
+                    "type": "Button",
+                    "id": "3a5caee2-f9ec-4ae2-8da0-347cbd4e6766",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "35afa995-f872-4d1e-80af-dfb803b5ecc1",
+                    "path": "<Keyboard>/j",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "joy",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "859fc9ec-2c11-45bd-81e7-f31b45a0a006",
+                    "path": "<Keyboard>/k",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "anger",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "6107491c-a03c-42f8-98f5-3d892e59ba15",
+                    "path": "<Keyboard>/l",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "sorrow",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "0a20046d-8542-4e79-8bf8-99a9ab55d4bc",
+                    "path": "<Keyboard>/u",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "surprise",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "b709502c-0023-42e6-afa2-627e781a9b4d",
+                    "path": "<Keyboard>/i",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "fun",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}

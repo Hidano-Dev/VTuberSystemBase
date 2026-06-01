@@ -98,7 +98,57 @@ MonoBehaviour:
       bones: []
       rendererPaths: []
       overlays: []
-    overlays: []
+    overlays:
+    - slot: a
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: i
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: u
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: e
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: o
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
   - id: anger
     name: Anger
     layer: emotion
@@ -154,7 +204,57 @@ MonoBehaviour:
       bones: []
       rendererPaths: []
       overlays: []
-    overlays: []
+    overlays:
+    - slot: a
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: i
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: u
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: e
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: o
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
   - id: sorrow
     name: Sorrow
     layer: emotion
@@ -204,7 +304,57 @@ MonoBehaviour:
       bones: []
       rendererPaths: []
       overlays: []
-    overlays: []
+    overlays:
+    - slot: a
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: i
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: u
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: e
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: o
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
   - id: surprise
     name: Surprise
     layer: emotion
@@ -254,7 +404,57 @@ MonoBehaviour:
       bones: []
       rendererPaths: []
       overlays: []
-    overlays: []
+    overlays:
+    - slot: a
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: i
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: u
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: e
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: o
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
   - id: fun
     name: Fun
     layer: emotion
@@ -298,7 +498,57 @@ MonoBehaviour:
       bones: []
       rendererPaths: []
       overlays: []
-    overlays: []
+    overlays:
+    - slot: a
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: i
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: u
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: e
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: o
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
   - id: lip_a
     name: Lip A
     layer: lipsync
@@ -323,7 +573,57 @@ MonoBehaviour:
       bones: []
       rendererPaths: []
       overlays: []
-    overlays: []
+    overlays:
+    - slot: a
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: i
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: u
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: e
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: o
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
   - id: lip_i
     name: Lip I
     layer: lipsync
@@ -348,7 +648,57 @@ MonoBehaviour:
       bones: []
       rendererPaths: []
       overlays: []
-    overlays: []
+    overlays:
+    - slot: a
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: i
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: u
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: e
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: o
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
   - id: lip_u
     name: Lip U
     layer: lipsync
@@ -373,7 +723,57 @@ MonoBehaviour:
       bones: []
       rendererPaths: []
       overlays: []
-    overlays: []
+    overlays:
+    - slot: a
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: i
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: u
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: e
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: o
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
   - id: lip_e
     name: Lip E
     layer: lipsync
@@ -398,7 +798,57 @@ MonoBehaviour:
       bones: []
       rendererPaths: []
       overlays: []
-    overlays: []
+    overlays:
+    - slot: a
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: i
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: u
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: e
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: o
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
   - id: lip_o
     name: Lip O
     layer: lipsync
@@ -423,7 +873,57 @@ MonoBehaviour:
       bones: []
       rendererPaths: []
       overlays: []
-    overlays: []
+    overlays:
+    - slot: a
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: i
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: u
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: e
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: o
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
   _baseExpression:
     animationClip: {fileID: 0}
     cachedSnapshot:
@@ -453,7 +953,7 @@ MonoBehaviour:
       type: {class: InputSystemAdapterBinding, ns: Hidano.FacialControl.Adapters.AdapterBindings.InputSystem, asm: Hidano.FacialControl.InputSystem}
       data:
         Slug: input
-        _inputActionAsset: {fileID: 11400000, guid: 1160ad9758649f94c8ca12463aaacd9e, type: 2}
+        _inputActionAsset: {fileID: -944628639613478452, guid: ad9ee5e16d71ccc4ba4b60817530f0ce, type: 3}
         _actionMapName: Expression
         _expressionBindings:
         - bindingMode: 0
