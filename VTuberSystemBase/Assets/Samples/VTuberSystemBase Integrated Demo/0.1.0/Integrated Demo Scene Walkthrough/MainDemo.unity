@@ -214,6 +214,7 @@ MonoBehaviour:
   - _slotId: slot-01
     _avatarKey: kizuna-ai-kamatte
     _displayName: Player 1
+  _amfiEnableFacial: 1
 --- !u!114 &1421610337
 MonoBehaviour:
   m_ObjectHideFlags: 0

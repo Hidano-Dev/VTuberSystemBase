@@ -66,6 +66,9 @@ namespace VTuberSystemBase.IntegratedDemo
         [SerializeField, Tooltip("起動時に AMFI が AddSlotAsync で初期割当するスロット roster（slotId→avatarKey）。RAC は空スロットを持たないため、ここで宣言したスロットだけが Character タブにカード表示され、以後 UI から再割当/Reset できる。空のときは slots=0 で起動。")]
         private List<AmfiSlotSeed> _amfiSeedSlots = new();
 
+        [SerializeField, Tooltip("Phase 2: ON にすると AMFI が FacialControllerAttacher を結線し、Active slot の avatar に FacialController を Add + Profile 割当 + Initialize する。表情は演者入力（FacialControl の AdapterBindings）で自走する。Scripting Define AMFI_FACIAL が必要。OFF では Phase 1（表示 + VMC mocap のみ）と同一挙動。")]
+        private bool _amfiEnableFacial;
+
         private CoreIpcBusProvider? _busProvider;
         private RacMainOutputAdapterHost? _racHost;
         private AmfiCompositionRoot? _amfiRoot;
@@ -410,6 +413,7 @@ namespace VTuberSystemBase.IntegratedDemo
                     outputSceneBootstrapper: _outputSceneBootstrapper,
                     coreIpcBusProviderBehaviour: _busProvider,
                     autoStart: false,
+                    enableFacial: _amfiEnableFacial,
                     seedSlots: _amfiSeedSlots);
                 _amfiRoot.OverrideServices(
                     dispatcher: dispatcher,

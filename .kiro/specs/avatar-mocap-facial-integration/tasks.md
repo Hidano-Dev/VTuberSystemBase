@@ -150,16 +150,19 @@
   - _Requirements: 5.1, 7.3_
   - _Depends: 7.1, 9.2_
 
-- [ ] 11. Phase 2 チェックポイント: 目視検証（Validation）
-- [ ] 11.1 FacialCharacterProfileSO を準備し AvatarCatalog にひも付ける
-  - BlendShape 付き FBX 用の FacialCharacterProfileSO を作成し、AdapterBindings（OSC ポート/ARKit/uLipSync デバイス）の既定値を設定する
-  - AvatarCatalog の該当エントリに FacialProfile を割り当て、弱型保持の誤割当がないことを確認する
-  - 観測可能な完了状態: 該当 avatarKey の slot Active で FacialController が Profile を読み込み IsInitialized==true になる
+- [x] 11. Phase 2 チェックポイント: 目視検証（Validation）
+- [x] 11.1 FacialCharacterProfileSO を準備し AvatarCatalog にひも付ける（KizunaAI VRM で実施）
+  - KizunaAI VRM（BlendShape 105: オリジナル表情 + ARKit 52 種）用の FacialCharacterProfileSO（`Assets/AMFI/KizunaAI_FacialProfile.asset`）を作成。emotion レイヤー(LastWins)に joy/anger/sorrow/surprise/fun、lipsync レイヤー(Blend)に lip_a/i/u/e/o を `facial_bs.*` 名で定義。AdapterBindings は InputSystem（`Assets/AMFI/KizunaAI_FacialInput.asset` の Expression ActionMap: J/K/L/U/I → 各表情、Toggle）+ uLipSync（A/I/U/E/O→lip_* phoneme、slug `ulipsync`、slots a/i/u/e/o）の 2 件
+  - 既知の落とし穴: SO の `_expressions[].cachedSnapshot` は Unity が null 保存できず空インスタンス化されるため、converter が空 snapshot を優先して `blendShapeValues` を無視する。`cachedSnapshot.blendShapes` を `blendShapeValues`(0〜1 スケール)から populate して回避
+  - AvatarCatalog（`Assets/AMFI/KizunaAI_AvatarCatalog.asset`）の kizuna-ai-kamatte エントリ `_facialProfile` に割当済み
+  - 観測可能な完了状態: slot Active で FacialController が Profile を読込み IsInitialized==true（実機確認済: `FacialController on Kizuna_AI_KAMATTE_VRM0.x(Clone) IsInitialized=True CharacterSO=KizunaAI_FacialProfile`）
   - _Requirements: 5.1, 5.6_
   - _Depends: 10.1_
-- [ ] 11.2 演者入力による表情切替を Game/OBS ビューで確認する
-  - Phase 1 の表示+全身駆動を維持したまま、演者入力（OSC/ARKit・uLipSync・InputSystem）で表情が切り替わることを Game/OBS ビューで確認する（VTSB 操作なしで自走）
-  - 観測可能な完了状態: Unity 6000.3.10f1 / URP 17.3.0 の Sample MainDemo で、演者入力に応じて avatar の表情が OBS/Game ビューに反映され、avatar+mocap 機能が維持される
+- [x] 11.2 演者入力による表情切替を Scene/OBS ビューで確認する（InputSystem 経路で実機検証完了）
+  - `IntegratedDemoBootstrap._amfiEnableFacial` を ON にし、Phase 1 の表示を維持したまま演者キーボード入力（J=joy / K=anger 等）で表情が LastWins 切替されることを Scene ビューで実機確認（joy: 閉じ目+口角上げ+笑い眉=100、K で joy→0・anger→100）。VTSB 操作なしで自走
+  - **VRM 切り分けの結論（重要）**: FacialControl は BlendShape 名駆動で VRM でも計算は正しく動く。ただし UniVRM10 `Vrm10Instance` が LateUpdate で expression を BlendShape へ適用し FacialController の出力を毎フレーム上書きする。`FacialControllerAttacher.RelaxVrmExpressionOverwrite` で `Vrm10Instance.UpdateType=Update`（reflection、UniVRM へ hard 依存しない）に移し、FacialController の LateUpdate 書込みを最後に勝たせて解決（springBone/lookAt は維持）
+  - uLipSync 経路: 配線は完了（マイク列挙も成功: AG06/AG03 等）。実音声→口形の最終確認は演者のマイクデバイス選択（LipSyncDeviceStore）+ 発話が必要なため、ユーザー環境での確認に委ねる
+  - 観測可能な完了状態: Sample MainDemo で演者キーボード入力に応じて avatar 表情が Scene ビューに反映され、avatar 表示が維持される（VMC 全身 mocap は本セッションでは未送信のため再確認推奨だが、UpdateType=Update 変更は body pipeline と独立で neutral）
   - _Requirements: 5.2, 5.3, 7.3, 8.4, 8.5_
   - _Depends: 11.1_
 

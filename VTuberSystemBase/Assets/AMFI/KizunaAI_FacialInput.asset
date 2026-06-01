@@ -1,0 +1,102 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 39fa3d8997a24136984ca6e2c99902bc, type: 3}
+  m_Name: KizunaAI_FacialInput
+  m_EditorClassIdentifier: Unity.InputSystem::UnityEngine.InputSystem.InputActionAsset
+  m_ActionMaps:
+  - m_Name: Expression
+    m_Id: a554bf6c-bbc8-40f0-8ea8-99557c466511
+    m_Asset: {fileID: 11400000}
+    m_Actions:
+    - m_Name: joy
+      m_Type: 1
+      m_ExpectedControlType: 
+      m_Id: b421ca81-c20f-4f73-b673-2c696cea2378
+      m_Processors: 
+      m_Interactions: 
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: anger
+      m_Type: 1
+      m_ExpectedControlType: 
+      m_Id: a43aeffc-d744-4826-ab3c-0653a5b711d7
+      m_Processors: 
+      m_Interactions: 
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: sorrow
+      m_Type: 1
+      m_ExpectedControlType: 
+      m_Id: bf5c786e-19ac-4f19-a8ac-83664405e828
+      m_Processors: 
+      m_Interactions: 
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: surprise
+      m_Type: 1
+      m_ExpectedControlType: 
+      m_Id: 778f9854-7ba6-4a99-86fe-384749cc6b1a
+      m_Processors: 
+      m_Interactions: 
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: fun
+      m_Type: 1
+      m_ExpectedControlType: 
+      m_Id: 3a5caee2-f9ec-4ae2-8da0-347cbd4e6766
+      m_Processors: 
+      m_Interactions: 
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    m_Bindings:
+    - m_Name: 
+      m_Id: 35afa995-f872-4d1e-80af-dfb803b5ecc1
+      m_Path: <Keyboard>/j
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: joy
+      m_Flags: 0
+    - m_Name: 
+      m_Id: 859fc9ec-2c11-45bd-81e7-f31b45a0a006
+      m_Path: <Keyboard>/k
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: anger
+      m_Flags: 0
+    - m_Name: 
+      m_Id: 6107491c-a03c-42f8-98f5-3d892e59ba15
+      m_Path: <Keyboard>/l
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: sorrow
+      m_Flags: 0
+    - m_Name: 
+      m_Id: 0a20046d-8542-4e79-8bf8-99a9ab55d4bc
+      m_Path: <Keyboard>/u
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: surprise
+      m_Flags: 0
+    - m_Name: 
+      m_Id: b709502c-0023-42e6-afa2-627e781a9b4d
+      m_Path: <Keyboard>/i
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: fun
+      m_Flags: 0
+  m_ControlSchemes: []
+  m_IsProjectWide: 0

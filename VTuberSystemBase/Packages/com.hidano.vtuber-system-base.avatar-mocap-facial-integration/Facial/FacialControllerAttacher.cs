@@ -87,6 +87,10 @@ namespace VTuberSystemBase.AvatarMocapFacialIntegration.Facial
                 return;
             }
 
+            // VRM(UniVRM10) avatar は Vrm10Instance が LateUpdate で expression を blendshape に適用し、
+            // FacialController が書いた値を毎フレーム 0 上書きしてしまう。これを抑止しないと表情が出ない。
+            RelaxVrmExpressionOverwrite(avatar);
+
             var controller = avatar.GetComponent<FacialController>() ?? avatar.AddComponent<FacialController>();
             controller.CharacterSO = profile;
 
@@ -126,6 +130,49 @@ namespace VTuberSystemBase.AvatarMocapFacialIntegration.Facial
             return _catalog.TryGetEntry(slotId, out var fallbackEntry)
                 ? fallbackEntry.FacialProfile as FacialCharacterProfileSO
                 : null;
+        }
+
+        /// <summary>
+        /// UniVRM10 の <c>Vrm10Instance</c> は既定で LateUpdate に expression を SkinnedMeshRenderer の
+        /// BlendShape へ適用するため、同じ LateUpdate で BlendShape を書く <see cref="FacialController"/> の
+        /// 出力を毎フレーム上書きして表情が一切見えなくなる。<c>UpdateType</c> を <c>Update</c> に移すと
+        /// VRM の expression / lookAt / springBone は Update（早いフェーズ）で適用され、FacialController の
+        /// LateUpdate 書き込みが最後に勝つ（springBone・lookAt は維持される）。
+        /// AMFI は UniVRM へ hard 依存しない方針のため、型名一致 + リフレクションで解決する
+        /// （FBX avatar には Vrm10Instance が無いので no-op）。
+        /// </summary>
+        private static void RelaxVrmExpressionOverwrite(GameObject avatar)
+        {
+            const string Vrm10InstanceTypeName = "UniVRM10.Vrm10Instance";
+            var comps = avatar.GetComponentsInChildren<MonoBehaviour>(true);
+            for (var i = 0; i < comps.Length; i++)
+            {
+                var c = comps[i];
+                if (c == null) continue;
+                var type = c.GetType();
+                if (type.FullName != Vrm10InstanceTypeName) continue;
+
+                var field = type.GetField("UpdateType");
+                if (field == null || !field.FieldType.IsEnum) return;
+
+                try
+                {
+                    var updateValue = Enum.Parse(field.FieldType, "Update");
+                    if (!Equals(field.GetValue(c), updateValue))
+                    {
+                        field.SetValue(c, updateValue);
+                        Debug.Log(
+                            $"[FacialControllerAttacher] Set {Vrm10InstanceTypeName}.UpdateType=Update on '{avatar.name}' "
+                            + "so FacialController owns face BlendShapes (VRM springBone/lookAt preserved).");
+                    }
+                }
+                catch (Exception ex)
+                {
+                    Debug.LogWarning($"[FacialControllerAttacher] Failed to relax VRM expression overwrite on '{avatar.name}': {ex.Message}");
+                }
+
+                return;
+            }
         }
 
         private static bool HasBlendShapeRenderer(GameObject avatar)
