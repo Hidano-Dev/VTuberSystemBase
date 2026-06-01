@@ -104,13 +104,13 @@
   - _Requirements: 8.1, 8.5_
   - _Depends: 7.1_
 
-- [ ] 8. Phase 1 チェックポイント: 目視検証（Validation）
+- [x] 8. Phase 1 チェックポイント: 目視検証（Validation）
 - [x] 8.1 検証用 FBX アバターを準備し AvatarCatalog に登録する（KizunaAI_KAMATTE VRM で実施。Character タブ候補表示・slot Active 化を確認済み）
   - ユーザー所有の Humanoid rig（Animator.isHuman==true）FBX を通常 Assets 配下に配置し、AvatarCatalog に avatarKey/DisplayName/AvatarPrefab を登録する（Phase 1 では FacialProfile は未設定で可）
   - 観測可能な完了状態: Character タブのアバター一覧に登録 avatarKey が表示され、スロットに割当可能になる
   - _Requirements: 2.1, 2.4, 8.2_
   - _Depends: 3.1, 7.2_
-- [ ] 8.2 Phase 1 目視検証シナリオを Game/OBS ビューで確認する
+- [x] 8.2 Phase 1 目視検証シナリオを Game/OBS ビューで確認する（KizunaAI VRM で表示・VMagicMirror VMC で全身追従を実機確認。送信停止時の姿勢保持も観測済み）
   - Play → Character タブで FBX をスロットに割当 → アバターが表示される（Spout/URP/RT 既存出力経路に乗る）ことを確認する
   - VMC 送信元（VSeeFace 等）で全身がモーションに追従して動くことを Game/OBS ビューで確認する
   - VMC 送信停止でアバターが直前姿勢を保持し、クラッシュ/エラー停止しないことを確認する
