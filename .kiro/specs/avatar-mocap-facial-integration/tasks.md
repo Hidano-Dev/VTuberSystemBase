@@ -105,7 +105,7 @@
   - _Depends: 7.1_
 
 - [ ] 8. Phase 1 チェックポイント: 目視検証（Validation）
-- [ ] 8.1 検証用 FBX アバターを準備し AvatarCatalog に登録する
+- [x] 8.1 検証用 FBX アバターを準備し AvatarCatalog に登録する（KizunaAI_KAMATTE VRM で実施。Character タブ候補表示・slot Active 化を確認済み）
   - ユーザー所有の Humanoid rig（Animator.isHuman==true）FBX を通常 Assets 配下に配置し、AvatarCatalog に avatarKey/DisplayName/AvatarPrefab を登録する（Phase 1 では FacialProfile は未設定で可）
   - 観測可能な完了状態: Character タブのアバター一覧に登録 avatarKey が表示され、スロットに割当可能になる
   - _Requirements: 2.1, 2.4, 8.2_

@@ -201,11 +201,15 @@ MonoBehaviour:
   _config:
     SkinProfile: {fileID: 11400000, guid: 87b0de3bd73c4d13aa962938e3c71b61, type: 2}
     UiTargetDisplay: 0
+    CreateOperatorUiPresenterCamera: 1
+    OperatorUiPresenterCameraBackgroundColor: {r: 0, g: 0, b: 0, a: 1}
     CameraOscHost: 127.0.0.1
     CameraOscPort: 9000
     CameraPresetPath: 
     AdapterStartupMaxFrames: 60
   _outputSceneBootstrapper: {fileID: 1421610337}
+  _amfiAvatarCatalog: {fileID: 11400000, guid: 90cccb59d29fe6d45a972cfd7dd73c7c, type: 2}
+  _preferAmfiWhenConfigured: 1
 --- !u!114 &1421610337
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -223,6 +227,9 @@ MonoBehaviour:
   _suppressEditorWarning: 0
   _routingProvider: 1
   _spoutSenderName: VsbMainOutput
+  _outputResolution: {x: 1920, y: 1080}
+  _cameraClearFlags: 2
+  _cameraBackgroundColor: {r: 0, g: 0, b: 0, a: 1}
   _autoStart: 1
   _minLogLevel: 1
 --- !u!4 &1421610338
