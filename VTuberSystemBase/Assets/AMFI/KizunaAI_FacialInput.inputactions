@@ -59,6 +59,15 @@
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": false
+                },
+                {
+                    "name": "eye",
+                    "type": "Value",
+                    "id": "2d28981c-d63f-4b68-bfc9-1d83ec37afaf",
+                    "expectedControlType": "Vector2",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
                 }
             ],
             "bindings": [
@@ -76,7 +85,7 @@
                 {
                     "name": "",
                     "id": "f9de241a-2d65-4ad8-8718-30fa0c43ee65",
-                    "path": "<Keyboard>/j",
+                    "path": "<XInputController>/buttonSouth",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -87,7 +96,7 @@
                 {
                     "name": "",
                     "id": "083e3276-01de-46a0-8aa1-8b3aa928ccca",
-                    "path": "<Keyboard>/k",
+                    "path": "<XInputController>/buttonEast",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -98,7 +107,7 @@
                 {
                     "name": "",
                     "id": "9c5fa71b-e519-49c8-bee4-bfd5a2845357",
-                    "path": "<Keyboard>/l",
+                    "path": "<XInputController>/buttonWest",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -109,7 +118,7 @@
                 {
                     "name": "",
                     "id": "2458b263-0d62-49be-bb26-14e3ebaec47b",
-                    "path": "<Keyboard>/i",
+                    "path": "<XInputController>/buttonNorth",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -120,11 +129,22 @@
                 {
                     "name": "",
                     "id": "43ae50f1-e9ba-43e0-a4b8-3ee898083925",
-                    "path": "<Keyboard>/u",
+                    "path": "<XInputController>/select",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
                     "action": "surprised",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "7223f2bf-8d4c-41ec-9963-85ed5e7b2114",
+                    "path": "<XInputController>/leftStick",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "eye",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }

@@ -58,11 +58,422 @@ MonoBehaviour:
     cachedSnapshot:
       transitionDuration: 0.1
       transitionCurvePreset: Linear
-      blendShapes: []
+      blendShapes:
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_wink_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_wink_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_close_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_close_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_surprise_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_surprise_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_sad_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_sad_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_angry_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_angry_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_downcast_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_downcast_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_a_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_i_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_u_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_e_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_o_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_oh_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_kiss_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_shout_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_small_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_serious_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_surprise_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_upCorner_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_upCorner_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_pullCorner_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_pullCorner_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_discontent_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_discontent_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_up_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_down_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_slide_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_slide_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.nose_up_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.nose_down_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_laugh_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_laugh_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_surprise_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_surprise_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_angry_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_angry_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_troubled_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_troubled_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_shout_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_shout_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_up_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_up_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_down_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_down_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.tooth_up_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.tooth_down_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.pupil_decrease_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.pupil_lookat_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeBlinkLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeBlinkRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookUpLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookUpRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookDownLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookDownRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookInLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookInRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookOutLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookOutRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeSquintLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeSquintRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeWideLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeWideRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.jawForward
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.jawOpen
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.jawLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.jawRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthPucker
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthFunnel
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthClose
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthSmileLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthSmileRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthFrownLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthFrownRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthDimpleLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthDimpleRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthStretchLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthStretchRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthRollUpper
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthRollLower
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthShrugUpper
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthShrugLower
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthPressLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthPressRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthUpperUpLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthUpperUpRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthLowerDownLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthLowerDownRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browDownLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browDownRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browOuterUpLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browOuterUpRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browInnerUp
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.cheekPuff
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.cheekSquintLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.cheekSquintRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.noseSneerLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.noseSneerRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.tongueOut
+        value: 0
       bones: []
-      rendererPaths: []
-      overlays: []
-    overlays: []
+      rendererPaths:
+      - geo_grp/face_geo
+      overlays:
+      - slot: a
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+      - slot: i
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+      - slot: u
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+      - slot: e
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+      - slot: o
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+    overlays:
+    - slot: a
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: i
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: u
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: e
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: o
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
   - id: joy
     name: Joy
     layer: emotion
@@ -79,28 +490,421 @@ MonoBehaviour:
       transitionDuration: 0.1
       transitionCurvePreset: Linear
       blendShapes:
-      - rendererPath: 
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.eye_wink_geo_L
-        value: 1
-      - rendererPath: 
+        value: 100
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.eye_wink_geo_R
-        value: 1
-      - rendererPath: 
+        value: 100
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_close_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_close_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_surprise_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_surprise_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_sad_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_sad_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_angry_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_angry_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_downcast_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_downcast_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.mouth_a_geo_C
-        value: 0.6146789
-      - rendererPath: 
+        value: 61.46789
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_i_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_u_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_e_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_o_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_oh_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_kiss_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_shout_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.mouth_small_geo_C
-        value: 0.6513761
-      - rendererPath: 
+        value: 65.13761
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_serious_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_surprise_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_upCorner_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_upCorner_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_pullCorner_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_pullCorner_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_discontent_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_discontent_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_up_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_down_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_slide_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_slide_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.nose_up_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.nose_down_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.brow_laugh_geo_L
-        value: 0.6238532
-      - rendererPath: 
+        value: 62.385323
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.brow_laugh_geo_R
-        value: 0.6238532
+        value: 62.385323
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_surprise_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_surprise_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_angry_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_angry_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_troubled_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_troubled_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_shout_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_shout_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_up_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_up_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_down_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_down_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.tooth_up_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.tooth_down_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.pupil_decrease_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.pupil_lookat_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeBlinkLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeBlinkRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookUpLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookUpRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookDownLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookDownRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookInLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookInRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookOutLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookOutRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeSquintLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeSquintRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeWideLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeWideRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.jawForward
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.jawOpen
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.jawLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.jawRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthPucker
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthFunnel
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthClose
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthSmileLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthSmileRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthFrownLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthFrownRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthDimpleLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthDimpleRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthStretchLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthStretchRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthRollUpper
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthRollLower
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthShrugUpper
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthShrugLower
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthPressLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthPressRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthUpperUpLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthUpperUpRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthLowerDownLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthLowerDownRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browDownLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browDownRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browOuterUpLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browOuterUpRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browInnerUp
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.cheekPuff
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.cheekSquintLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.cheekSquintRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.noseSneerLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.noseSneerRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.tongueOut
+        value: 0
       bones: []
-      rendererPaths: []
-      overlays: []
-    overlays: []
+      rendererPaths:
+      - geo_grp/face_geo
+      overlays:
+      - slot: a
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+      - slot: i
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+      - slot: u
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+      - slot: e
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+      - slot: o
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+    overlays:
+    - slot: a
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: i
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: u
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: e
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: o
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
   - id: angry
     name: Angry
     layer: emotion
@@ -117,46 +921,421 @@ MonoBehaviour:
       transitionDuration: 0.1
       transitionCurvePreset: Linear
       blendShapes:
-      - rendererPath: 
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_wink_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_wink_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_close_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_close_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_surprise_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_surprise_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.eye_sad_geo_L
-        value: 0.13333334
-      - rendererPath: 
+        value: 13.333334
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.eye_sad_geo_R
-        value: 0.13333334
-      - rendererPath: 
+        value: 13.333334
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.eye_angry_geo_L
-        value: 0.11111112
-      - rendererPath: 
+        value: 11.111112
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.eye_angry_geo_R
-        value: 0.11111112
-      - rendererPath: 
+        value: 11.111112
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.eye_downcast_geo_L
-        value: 0.6577778
-      - rendererPath: 
+        value: 65.77778
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.eye_downcast_geo_R
-        value: 0.6577778
-      - rendererPath: 
+        value: 65.77778
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_a_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_i_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_u_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_e_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_o_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_oh_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_kiss_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_shout_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.mouth_small_geo_C
-        value: 0.48
-      - rendererPath: 
+        value: 48
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.mouth_serious_geo_C
-        value: 1
-      - rendererPath: 
+        value: 100
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_surprise_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_upCorner_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_upCorner_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_pullCorner_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_pullCorner_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_discontent_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_discontent_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_up_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_down_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_slide_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_slide_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.nose_up_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.nose_down_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_laugh_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_laugh_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_surprise_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_surprise_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.brow_angry_geo_L
-        value: 0.58715594
-      - rendererPath: 
+        value: 58.715595
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.brow_angry_geo_R
-        value: 0.58715594
-      - rendererPath: 
+        value: 58.715595
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_troubled_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_troubled_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_shout_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_shout_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_up_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_up_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.brow_down_geo_L
-        value: 0.123853214
-      - rendererPath: 
+        value: 12.385322
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.brow_down_geo_R
-        value: 0.123853214
+        value: 12.385322
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.tooth_up_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.tooth_down_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.pupil_decrease_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.pupil_lookat_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeBlinkLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeBlinkRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookUpLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookUpRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookDownLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookDownRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookInLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookInRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookOutLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookOutRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeSquintLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeSquintRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeWideLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeWideRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.jawForward
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.jawOpen
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.jawLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.jawRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthPucker
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthFunnel
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthClose
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthSmileLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthSmileRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthFrownLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthFrownRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthDimpleLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthDimpleRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthStretchLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthStretchRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthRollUpper
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthRollLower
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthShrugUpper
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthShrugLower
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthPressLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthPressRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthUpperUpLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthUpperUpRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthLowerDownLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthLowerDownRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browDownLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browDownRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browOuterUpLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browOuterUpRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browInnerUp
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.cheekPuff
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.cheekSquintLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.cheekSquintRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.noseSneerLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.noseSneerRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.tongueOut
+        value: 0
       bones: []
-      rendererPaths: []
-      overlays: []
-    overlays: []
+      rendererPaths:
+      - geo_grp/face_geo
+      overlays:
+      - slot: a
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+      - slot: i
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+      - slot: u
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+      - slot: e
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+      - slot: o
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+    overlays:
+    - slot: a
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: i
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: u
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: e
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: o
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
   - id: sorrow
     name: Sorrow
     layer: emotion
@@ -173,46 +1352,421 @@ MonoBehaviour:
       transitionDuration: 0.1
       transitionCurvePreset: Linear
       blendShapes:
-      - rendererPath: 
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_wink_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_wink_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_close_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_close_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_surprise_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_surprise_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.eye_sad_geo_L
-        value: 0.32
-      - rendererPath: 
+        value: 32
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.eye_sad_geo_R
-        value: 0.32
-      - rendererPath: 
+        value: 32
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_angry_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_angry_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.eye_downcast_geo_L
-        value: 0.27555555
-      - rendererPath: 
+        value: 27.555555
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.eye_downcast_geo_R
-        value: 0.27555555
-      - rendererPath: 
+        value: 27.555555
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_a_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_i_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_u_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_e_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_o_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_oh_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_kiss_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_shout_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.mouth_small_geo_C
-        value: 0.46222222
-      - rendererPath: 
+        value: 46.22222
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.mouth_serious_geo_C
-        value: 0.9155556
-      - rendererPath: 
+        value: 91.55556
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_surprise_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_upCorner_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_upCorner_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_pullCorner_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_pullCorner_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.mouth_discontent_geo_L
-        value: 0.27555555
-      - rendererPath: 
+        value: 27.555555
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.mouth_discontent_geo_R
-        value: 0.27555555
-      - rendererPath: 
+        value: 27.555555
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.mouth_up_geo_C
-        value: 0.48
-      - rendererPath: 
+        value: 48
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.mouth_down_geo_C
-        value: 0.3288889
-      - rendererPath: 
+        value: 32.88889
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_slide_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_slide_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.nose_up_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.nose_down_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_laugh_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_laugh_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_surprise_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_surprise_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_angry_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_angry_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.brow_troubled_geo_L
-        value: 0.95555556
-      - rendererPath: 
+        value: 95.55556
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.brow_troubled_geo_R
-        value: 0.95555556
+        value: 95.55556
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_shout_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_shout_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_up_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_up_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_down_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_down_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.tooth_up_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.tooth_down_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.pupil_decrease_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.pupil_lookat_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeBlinkLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeBlinkRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookUpLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookUpRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookDownLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookDownRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookInLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookInRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookOutLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookOutRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeSquintLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeSquintRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeWideLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeWideRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.jawForward
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.jawOpen
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.jawLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.jawRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthPucker
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthFunnel
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthClose
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthSmileLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthSmileRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthFrownLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthFrownRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthDimpleLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthDimpleRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthStretchLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthStretchRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthRollUpper
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthRollLower
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthShrugUpper
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthShrugLower
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthPressLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthPressRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthUpperUpLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthUpperUpRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthLowerDownLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthLowerDownRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browDownLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browDownRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browOuterUpLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browOuterUpRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browInnerUp
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.cheekPuff
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.cheekSquintLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.cheekSquintRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.noseSneerLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.noseSneerRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.tongueOut
+        value: 0
       bones: []
-      rendererPaths: []
-      overlays: []
-    overlays: []
+      rendererPaths:
+      - geo_grp/face_geo
+      overlays:
+      - slot: a
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+      - slot: i
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+      - slot: u
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+      - slot: e
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+      - slot: o
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+    overlays:
+    - slot: a
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: i
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: u
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: e
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: o
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
   - id: fun
     name: Fun
     layer: emotion
@@ -229,34 +1783,421 @@ MonoBehaviour:
       transitionDuration: 0.1
       transitionCurvePreset: Linear
       blendShapes:
-      - rendererPath: 
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_wink_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_wink_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_close_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_close_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_surprise_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_surprise_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.eye_sad_geo_L
-        value: 0.23853211
-      - rendererPath: 
+        value: 23.85321
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.eye_sad_geo_R
-        value: 0.23853211
-      - rendererPath: 
+        value: 23.85321
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_angry_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_angry_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_downcast_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_downcast_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_a_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_i_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_u_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_e_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_o_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_oh_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_kiss_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_shout_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_small_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_serious_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_surprise_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.mouth_upCorner_geo_L
-        value: 0.74666667
-      - rendererPath: 
+        value: 74.666664
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.mouth_upCorner_geo_R
-        value: 0.74666667
-      - rendererPath: 
+        value: 74.666664
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.mouth_pullCorner_geo_L
-        value: 0.49812734
-      - rendererPath: 
+        value: 49.812733
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.mouth_pullCorner_geo_R
-        value: 0.49812734
-      - rendererPath: 
+        value: 49.812733
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_discontent_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_discontent_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_up_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_down_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_slide_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_slide_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.nose_up_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.nose_down_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.brow_laugh_geo_L
-        value: 0.45318353
-      - rendererPath: 
+        value: 45.31835
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.brow_laugh_geo_R
-        value: 0.45318353
+        value: 45.31835
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_surprise_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_surprise_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_angry_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_angry_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_troubled_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_troubled_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_shout_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_shout_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_up_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_up_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_down_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_down_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.tooth_up_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.tooth_down_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.pupil_decrease_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.pupil_lookat_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeBlinkLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeBlinkRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookUpLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookUpRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookDownLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookDownRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookInLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookInRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookOutLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookOutRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeSquintLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeSquintRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeWideLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeWideRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.jawForward
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.jawOpen
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.jawLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.jawRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthPucker
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthFunnel
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthClose
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthSmileLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthSmileRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthFrownLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthFrownRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthDimpleLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthDimpleRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthStretchLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthStretchRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthRollUpper
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthRollLower
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthShrugUpper
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthShrugLower
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthPressLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthPressRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthUpperUpLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthUpperUpRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthLowerDownLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthLowerDownRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browDownLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browDownRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browOuterUpLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browOuterUpRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browInnerUp
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.cheekPuff
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.cheekSquintLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.cheekSquintRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.noseSneerLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.noseSneerRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.tongueOut
+        value: 0
       bones: []
-      rendererPaths: []
-      overlays: []
-    overlays: []
+      rendererPaths:
+      - geo_grp/face_geo
+      overlays:
+      - slot: a
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+      - slot: i
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+      - slot: u
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+      - slot: e
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+      - slot: o
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+    overlays:
+    - slot: a
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: i
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: u
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: e
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: o
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
   - id: surprised
     name: Surprised
     layer: emotion
@@ -273,31 +2214,421 @@ MonoBehaviour:
       transitionDuration: 0.1
       transitionCurvePreset: Linear
       blendShapes:
-      - rendererPath: 
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_wink_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_wink_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_close_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_close_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.eye_surprise_geo_L
-        value: 0.8027523
-      - rendererPath: 
+        value: 80.27523
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.eye_surprise_geo_R
-        value: 0.8027523
-      - rendererPath: 
+        value: 80.27523
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_sad_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_sad_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_angry_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_angry_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_downcast_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_downcast_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.mouth_a_geo_C
-        value: 0.16055046
-      - rendererPath: 
+        value: 16.055046
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_i_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_u_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_e_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_o_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_oh_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_kiss_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_shout_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.mouth_small_geo_C
-        value: 0.6844444
-      - rendererPath: 
+        value: 68.44444
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_serious_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.mouth_surprise_geo_C
-        value: 0.7111111
-      - rendererPath: 
+        value: 71.111115
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_upCorner_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_upCorner_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_pullCorner_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_pullCorner_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_discontent_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_discontent_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_up_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_down_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_slide_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_slide_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.nose_up_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.nose_down_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_laugh_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_laugh_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.brow_surprise_geo_L
-        value: 0.8899082
-      - rendererPath: 
+        value: 88.99082
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.brow_surprise_geo_R
-        value: 0.8899082
+        value: 88.99082
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_angry_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_angry_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_troubled_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_troubled_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_shout_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_shout_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_up_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_up_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_down_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_down_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.tooth_up_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.tooth_down_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.pupil_decrease_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.pupil_lookat_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeBlinkLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeBlinkRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookUpLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookUpRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookDownLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookDownRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookInLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookInRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookOutLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookOutRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeSquintLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeSquintRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeWideLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeWideRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.jawForward
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.jawOpen
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.jawLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.jawRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthPucker
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthFunnel
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthClose
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthSmileLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthSmileRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthFrownLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthFrownRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthDimpleLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthDimpleRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthStretchLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthStretchRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthRollUpper
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthRollLower
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthShrugUpper
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthShrugLower
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthPressLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthPressRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthUpperUpLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthUpperUpRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthLowerDownLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthLowerDownRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browDownLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browDownRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browOuterUpLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browOuterUpRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browInnerUp
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.cheekPuff
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.cheekSquintLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.cheekSquintRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.noseSneerLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.noseSneerRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.tongueOut
+        value: 0
       bones: []
-      rendererPaths: []
-      overlays: []
-    overlays: []
+      rendererPaths:
+      - geo_grp/face_geo
+      overlays:
+      - slot: a
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+      - slot: i
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+      - slot: u
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+      - slot: e
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+      - slot: o
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+    overlays:
+    - slot: a
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: i
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: u
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: e
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: o
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
   - id: lip_a
     name: Lip A
     layer: lipsync
@@ -313,16 +2644,421 @@ MonoBehaviour:
       transitionDuration: 0.1
       transitionCurvePreset: Linear
       blendShapes:
-      - rendererPath: 
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_wink_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_wink_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_close_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_close_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_surprise_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_surprise_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_sad_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_sad_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_angry_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_angry_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_downcast_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_downcast_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.mouth_a_geo_C
-        value: 0.6805556
-      - rendererPath: 
+        value: 68.05556
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_i_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_u_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_e_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_o_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_oh_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_kiss_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_shout_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.mouth_small_geo_C
-        value: 0.7844037
+        value: 78.44037
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_serious_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_surprise_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_upCorner_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_upCorner_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_pullCorner_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_pullCorner_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_discontent_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_discontent_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_up_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_down_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_slide_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_slide_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.nose_up_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.nose_down_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_laugh_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_laugh_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_surprise_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_surprise_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_angry_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_angry_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_troubled_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_troubled_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_shout_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_shout_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_up_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_up_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_down_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_down_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.tooth_up_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.tooth_down_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.pupil_decrease_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.pupil_lookat_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeBlinkLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeBlinkRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookUpLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookUpRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookDownLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookDownRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookInLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookInRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookOutLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookOutRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeSquintLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeSquintRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeWideLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeWideRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.jawForward
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.jawOpen
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.jawLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.jawRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthPucker
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthFunnel
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthClose
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthSmileLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthSmileRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthFrownLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthFrownRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthDimpleLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthDimpleRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthStretchLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthStretchRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthRollUpper
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthRollLower
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthShrugUpper
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthShrugLower
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthPressLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthPressRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthUpperUpLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthUpperUpRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthLowerDownLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthLowerDownRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browDownLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browDownRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browOuterUpLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browOuterUpRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browInnerUp
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.cheekPuff
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.cheekSquintLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.cheekSquintRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.noseSneerLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.noseSneerRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.tongueOut
+        value: 0
       bones: []
-      rendererPaths: []
-      overlays: []
-    overlays: []
+      rendererPaths:
+      - geo_grp/face_geo
+      overlays:
+      - slot: a
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+      - slot: i
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+      - slot: u
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+      - slot: e
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+      - slot: o
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+    overlays:
+    - slot: a
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: i
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: u
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: e
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: o
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
   - id: lip_i
     name: Lip I
     layer: lipsync
@@ -338,22 +3074,421 @@ MonoBehaviour:
       transitionDuration: 0.1
       transitionCurvePreset: Linear
       blendShapes:
-      - rendererPath: 
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_wink_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_wink_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_close_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_close_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_surprise_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_surprise_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_sad_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_sad_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_angry_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_angry_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_downcast_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_downcast_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_a_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.mouth_i_geo_C
-        value: 0.7477065
-      - rendererPath: 
+        value: 74.770645
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_u_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_e_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_o_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_oh_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_kiss_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_shout_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.mouth_small_geo_C
-        value: 0.5
-      - rendererPath: 
+        value: 50
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_serious_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_surprise_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_upCorner_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_upCorner_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_pullCorner_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_pullCorner_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.mouth_discontent_geo_L
-        value: 0.32568806
-      - rendererPath: 
+        value: 32.568806
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.mouth_discontent_geo_R
-        value: 0.32568806
+        value: 32.568806
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_up_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_down_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_slide_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_slide_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.nose_up_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.nose_down_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_laugh_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_laugh_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_surprise_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_surprise_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_angry_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_angry_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_troubled_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_troubled_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_shout_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_shout_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_up_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_up_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_down_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_down_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.tooth_up_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.tooth_down_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.pupil_decrease_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.pupil_lookat_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeBlinkLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeBlinkRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookUpLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookUpRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookDownLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookDownRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookInLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookInRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookOutLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookOutRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeSquintLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeSquintRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeWideLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeWideRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.jawForward
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.jawOpen
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.jawLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.jawRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthPucker
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthFunnel
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthClose
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthSmileLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthSmileRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthFrownLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthFrownRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthDimpleLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthDimpleRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthStretchLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthStretchRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthRollUpper
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthRollLower
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthShrugUpper
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthShrugLower
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthPressLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthPressRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthUpperUpLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthUpperUpRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthLowerDownLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthLowerDownRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browDownLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browDownRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browOuterUpLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browOuterUpRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browInnerUp
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.cheekPuff
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.cheekSquintLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.cheekSquintRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.noseSneerLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.noseSneerRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.tongueOut
+        value: 0
       bones: []
-      rendererPaths: []
-      overlays: []
-    overlays: []
+      rendererPaths:
+      - geo_grp/face_geo
+      overlays:
+      - slot: a
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+      - slot: i
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+      - slot: u
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+      - slot: e
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+      - slot: o
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+    overlays:
+    - slot: a
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: i
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: u
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: e
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: o
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
   - id: lip_u
     name: Lip U
     layer: lipsync
@@ -369,28 +3504,421 @@ MonoBehaviour:
       transitionDuration: 0.1
       transitionCurvePreset: Linear
       blendShapes:
-      - rendererPath: 
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_wink_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_wink_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_close_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_close_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_surprise_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_surprise_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_sad_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_sad_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_angry_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_angry_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_downcast_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_downcast_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_a_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_i_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.mouth_u_geo_C
-        value: 0.70642203
-      - rendererPath: 
+        value: 70.642204
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_e_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.mouth_o_geo_C
-        value: 0.075555556
-      - rendererPath: 
+        value: 7.5555553
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.mouth_oh_geo_C
-        value: 0.14222223
-      - rendererPath: 
+        value: 14.222222
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_kiss_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_shout_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.mouth_small_geo_C
-        value: 0.3440367
-      - rendererPath: 
+        value: 34.40367
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_serious_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_surprise_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_upCorner_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_upCorner_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.mouth_pullCorner_geo_L
-        value: 0.29777777
-      - rendererPath: 
+        value: 29.777777
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.mouth_pullCorner_geo_R
-        value: 0.29777777
+        value: 29.777777
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_discontent_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_discontent_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_up_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_down_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_slide_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_slide_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.nose_up_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.nose_down_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_laugh_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_laugh_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_surprise_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_surprise_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_angry_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_angry_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_troubled_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_troubled_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_shout_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_shout_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_up_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_up_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_down_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_down_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.tooth_up_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.tooth_down_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.pupil_decrease_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.pupil_lookat_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeBlinkLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeBlinkRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookUpLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookUpRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookDownLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookDownRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookInLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookInRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookOutLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookOutRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeSquintLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeSquintRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeWideLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeWideRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.jawForward
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.jawOpen
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.jawLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.jawRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthPucker
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthFunnel
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthClose
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthSmileLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthSmileRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthFrownLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthFrownRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthDimpleLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthDimpleRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthStretchLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthStretchRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthRollUpper
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthRollLower
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthShrugUpper
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthShrugLower
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthPressLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthPressRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthUpperUpLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthUpperUpRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthLowerDownLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthLowerDownRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browDownLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browDownRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browOuterUpLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browOuterUpRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browInnerUp
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.cheekPuff
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.cheekSquintLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.cheekSquintRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.noseSneerLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.noseSneerRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.tongueOut
+        value: 0
       bones: []
-      rendererPaths: []
-      overlays: []
-    overlays: []
+      rendererPaths:
+      - geo_grp/face_geo
+      overlays:
+      - slot: a
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+      - slot: i
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+      - slot: u
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+      - slot: e
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+      - slot: o
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+    overlays:
+    - slot: a
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: i
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: u
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: e
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: o
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
   - id: lip_e
     name: Lip E
     layer: lipsync
@@ -406,22 +3934,421 @@ MonoBehaviour:
       transitionDuration: 0.1
       transitionCurvePreset: Linear
       blendShapes:
-      - rendererPath: 
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_wink_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_wink_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_close_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_close_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_surprise_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_surprise_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_sad_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_sad_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_angry_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_angry_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_downcast_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_downcast_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_a_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_i_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_u_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.mouth_e_geo_C
-        value: 0.79816514
-      - rendererPath: 
+        value: 79.81651
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_o_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_oh_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_kiss_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_shout_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.mouth_small_geo_C
-        value: 0.69266057
-      - rendererPath: 
+        value: 69.26606
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_serious_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_surprise_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_upCorner_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_upCorner_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_pullCorner_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_pullCorner_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.mouth_discontent_geo_L
-        value: 0.44
-      - rendererPath: 
+        value: 44
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.mouth_discontent_geo_R
-        value: 0.44
+        value: 44
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_up_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_down_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_slide_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_slide_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.nose_up_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.nose_down_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_laugh_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_laugh_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_surprise_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_surprise_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_angry_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_angry_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_troubled_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_troubled_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_shout_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_shout_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_up_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_up_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_down_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_down_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.tooth_up_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.tooth_down_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.pupil_decrease_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.pupil_lookat_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeBlinkLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeBlinkRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookUpLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookUpRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookDownLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookDownRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookInLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookInRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookOutLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookOutRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeSquintLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeSquintRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeWideLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeWideRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.jawForward
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.jawOpen
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.jawLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.jawRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthPucker
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthFunnel
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthClose
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthSmileLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthSmileRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthFrownLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthFrownRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthDimpleLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthDimpleRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthStretchLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthStretchRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthRollUpper
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthRollLower
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthShrugUpper
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthShrugLower
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthPressLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthPressRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthUpperUpLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthUpperUpRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthLowerDownLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthLowerDownRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browDownLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browDownRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browOuterUpLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browOuterUpRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browInnerUp
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.cheekPuff
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.cheekSquintLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.cheekSquintRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.noseSneerLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.noseSneerRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.tongueOut
+        value: 0
       bones: []
-      rendererPaths: []
-      overlays: []
-    overlays: []
+      rendererPaths:
+      - geo_grp/face_geo
+      overlays:
+      - slot: a
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+      - slot: i
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+      - slot: u
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+      - slot: e
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+      - slot: o
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+    overlays:
+    - slot: a
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: i
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: u
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: e
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: o
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
   - id: lip_o
     name: Lip O
     layer: lipsync
@@ -437,16 +4364,851 @@ MonoBehaviour:
       transitionDuration: 0.1
       transitionCurvePreset: Linear
       blendShapes:
-      - rendererPath: 
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_wink_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_wink_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_close_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_close_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_surprise_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_surprise_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_sad_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_sad_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_angry_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_angry_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_downcast_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_downcast_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_a_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_i_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_u_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_e_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.mouth_o_geo_C
-        value: 0.61926603
-      - rendererPath: 
+        value: 61.926605
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_oh_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_kiss_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_shout_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
         name: facial_bs.mouth_small_geo_C
-        value: 0.47247708
+        value: 47.247707
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_serious_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_surprise_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_upCorner_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_upCorner_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_pullCorner_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_pullCorner_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_discontent_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_discontent_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_up_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_down_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_slide_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_slide_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.nose_up_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.nose_down_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_laugh_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_laugh_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_surprise_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_surprise_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_angry_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_angry_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_troubled_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_troubled_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_shout_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_shout_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_up_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_up_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_down_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_down_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.tooth_up_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.tooth_down_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.pupil_decrease_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.pupil_lookat_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeBlinkLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeBlinkRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookUpLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookUpRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookDownLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookDownRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookInLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookInRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookOutLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookOutRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeSquintLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeSquintRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeWideLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeWideRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.jawForward
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.jawOpen
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.jawLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.jawRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthPucker
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthFunnel
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthClose
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthSmileLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthSmileRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthFrownLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthFrownRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthDimpleLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthDimpleRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthStretchLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthStretchRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthRollUpper
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthRollLower
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthShrugUpper
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthShrugLower
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthPressLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthPressRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthUpperUpLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthUpperUpRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthLowerDownLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthLowerDownRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browDownLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browDownRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browOuterUpLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browOuterUpRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browInnerUp
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.cheekPuff
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.cheekSquintLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.cheekSquintRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.noseSneerLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.noseSneerRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.tongueOut
+        value: 0
       bones: []
-      rendererPaths: []
-      overlays: []
-    overlays: []
+      rendererPaths:
+      - geo_grp/face_geo
+      overlays:
+      - slot: a
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+      - slot: i
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+      - slot: u
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+      - slot: e
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+      - slot: o
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+    overlays:
+    - slot: a
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: i
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: u
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: e
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: o
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+  - id: 3c3562e9648a49ec9e6c32c7dbd5581f
+    name: "\u65B0\u898F\u8868\u60C5"
+    layer: emotion
+    isGaze: 1
+    animationClip: {fileID: 7400000, guid: 8463a4048f9ba81488067946abbfb4cf, type: 2}
+    transitionDuration: 0.1
+    transitionCurve:
+      type: 0
+      keys: []
+    blendShapeValues: []
+    layerOverrideMask: []
+    cachedSnapshot:
+      transitionDuration: 0.1
+      transitionCurvePreset: Linear
+      blendShapes:
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_wink_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_wink_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_close_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_close_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_surprise_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_surprise_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_sad_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_sad_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_angry_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_angry_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_downcast_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eye_downcast_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_a_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_i_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_u_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_e_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_o_geo_C
+        value: 61.926605
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_oh_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_kiss_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_shout_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_small_geo_C
+        value: 47.247707
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_serious_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_surprise_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_upCorner_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_upCorner_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_pullCorner_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_pullCorner_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_discontent_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_discontent_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_up_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_down_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_slide_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouth_slide_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.nose_up_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.nose_down_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_laugh_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_laugh_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_surprise_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_surprise_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_angry_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_angry_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_troubled_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_troubled_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_shout_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_shout_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_up_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_up_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_down_geo_L
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.brow_down_geo_R
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.tooth_up_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.tooth_down_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.pupil_decrease_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.pupil_lookat_geo_C
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeBlinkLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeBlinkRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookUpLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookUpRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookDownLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookDownRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookInLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookInRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookOutLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeLookOutRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeSquintLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeSquintRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeWideLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.eyeWideRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.jawForward
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.jawOpen
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.jawLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.jawRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthPucker
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthFunnel
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthClose
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthSmileLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthSmileRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthFrownLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthFrownRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthDimpleLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthDimpleRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthStretchLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthStretchRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthRollUpper
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthRollLower
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthShrugUpper
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthShrugLower
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthPressLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthPressRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthUpperUpLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthUpperUpRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthLowerDownLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.mouthLowerDownRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browDownLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browDownRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browOuterUpLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browOuterUpRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.browInnerUp
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.cheekPuff
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.cheekSquintLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.cheekSquintRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.noseSneerLeft
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.noseSneerRight
+        value: 0
+      - rendererPath: geo_grp/face_geo
+        name: facial_bs.tongueOut
+        value: 0
+      bones: []
+      rendererPaths:
+      - geo_grp/face_geo
+      overlays:
+      - slot: a
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+      - slot: i
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+      - slot: u
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+      - slot: e
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+      - slot: o
+        suppress: 0
+        snapshot:
+          transitionDuration: 0.06666667
+          transitionCurvePreset: Linear
+          blendShapes: []
+          bones: []
+          rendererPaths: []
+          overlays: []
+    overlays:
+    - slot: a
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: i
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: u
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: e
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
+    - slot: o
+      suppress: 0
+      animationClip: {fileID: 0}
+      cachedSnapshot:
+        transitionDuration: 0.06666667
+        transitionCurvePreset: Linear
+        blendShapes: []
+        bones: []
+        rendererPaths: []
+        overlays: []
   _baseExpression:
     animationClip: {fileID: 0}
     cachedSnapshot:
@@ -457,7 +5219,31 @@ MonoBehaviour:
       rendererPaths: []
       overlays: []
   _rendererPaths: []
-  _gazeConfigs: []
+  _gazeConfigs:
+  - expressionId: 3c3562e9648a49ec9e6c32c7dbd5581f
+    useDistinctLeftRight: 0
+    sourceIdLeft: 
+    sourceIdRight: 
+    leftEyeBonePath: J_L_eye
+    leftEyeInitialRotation: {x: 0, y: 0, z: 0}
+    leftEyeYawAxisLocal: {x: 0, y: 1, z: 0}
+    leftEyePitchAxisLocal: {x: 1, y: 0, z: 0}
+    rightEyeBonePath: J_R_eye
+    rightEyeInitialRotation: {x: 0, y: 0, z: 0}
+    rightEyeYawAxisLocal: {x: 0, y: 1, z: 0}
+    rightEyePitchAxisLocal: {x: 1, y: 0, z: 0}
+    lookUpAngle: 15
+    lookDownAngle: 9
+    outerYawAngle: 15
+    innerYawAngle: 18
+    lookLeftClip: {fileID: 0}
+    lookRightClip: {fileID: 0}
+    lookUpClip: {fileID: 0}
+    lookDownClip: {fileID: 0}
+    lookLeftSamples: []
+    lookRightSamples: []
+    lookUpSamples: []
+    lookDownSamples: []
   _slots:
   - a
   - i
@@ -485,7 +5271,7 @@ MonoBehaviour:
           actionNameLeft: 
           actionNameRight: 
           expressionId: neutral
-          triggerMode: 1
+          triggerMode: 0
           overlaySlot: 
           overlayTargetLayer: overlay
         - bindingMode: 0
@@ -494,7 +5280,7 @@ MonoBehaviour:
           actionNameLeft: 
           actionNameRight: 
           expressionId: joy
-          triggerMode: 1
+          triggerMode: 0
           overlaySlot: 
           overlayTargetLayer: overlay
         - bindingMode: 0
@@ -503,7 +5289,7 @@ MonoBehaviour:
           actionNameLeft: 
           actionNameRight: 
           expressionId: angry
-          triggerMode: 1
+          triggerMode: 0
           overlaySlot: 
           overlayTargetLayer: overlay
         - bindingMode: 0
@@ -512,7 +5298,7 @@ MonoBehaviour:
           actionNameLeft: 
           actionNameRight: 
           expressionId: sorrow
-          triggerMode: 1
+          triggerMode: 0
           overlaySlot: 
           overlayTargetLayer: overlay
         - bindingMode: 0
@@ -521,7 +5307,7 @@ MonoBehaviour:
           actionNameLeft: 
           actionNameRight: 
           expressionId: fun
-          triggerMode: 1
+          triggerMode: 0
           overlaySlot: 
           overlayTargetLayer: overlay
         - bindingMode: 0
@@ -530,7 +5316,16 @@ MonoBehaviour:
           actionNameLeft: 
           actionNameRight: 
           expressionId: surprised
-          triggerMode: 1
+          triggerMode: 0
+          overlaySlot: 
+          overlayTargetLayer: overlay
+        - bindingMode: 1
+          actionName: eye
+          useDistinctLeftRight: 0
+          actionNameLeft: 
+          actionNameRight: 
+          expressionId: 3c3562e9648a49ec9e6c32c7dbd5581f
+          triggerMode: 0
           overlaySlot: 
           overlayTargetLayer: overlay
     - rid: 6182672660740440192

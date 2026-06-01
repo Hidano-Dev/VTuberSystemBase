@@ -47,6 +47,9 @@ namespace VTuberSystemBase.AvatarMocapFacialIntegration.Composition
         [SerializeField] private bool _autoStart = true;
         [SerializeField] private bool _enableFacial;
 
+        [SerializeField, Tooltip("ON にすると MoCap(VMC) が送る目線(LeftEye/RightEye)ボーンの適用を打ち消し、目線を FacialControl の gaze など別系統に委ねる。VMC の目線と FacialControl の目線が競合する場合に使う。")]
+        private bool _suppressMocapEyeControl;
+
         [Header("Diagnostics")]
         [SerializeField] private AdapterLogLevel _minLogLevel = AdapterLogLevel.Info;
 
@@ -71,6 +74,7 @@ namespace VTuberSystemBase.AvatarMocapFacialIntegration.Composition
             MonoBehaviour coreIpcBusProviderBehaviour = null,
             bool? autoStart = null,
             bool? enableFacial = null,
+            bool? suppressMocapEyeControl = null,
             IReadOnlyList<AmfiSlotSeed> seedSlots = null)
         {
             _avatarCatalog = avatarCatalog ?? _avatarCatalog;
@@ -84,6 +88,11 @@ namespace VTuberSystemBase.AvatarMocapFacialIntegration.Composition
             if (enableFacial.HasValue)
             {
                 _enableFacial = enableFacial.Value;
+            }
+
+            if (suppressMocapEyeControl.HasValue)
+            {
+                _suppressMocapEyeControl = suppressMocapEyeControl.Value;
             }
 
             if (seedSlots != null)
@@ -179,7 +188,9 @@ namespace VTuberSystemBase.AvatarMocapFacialIntegration.Composition
                 return;
             }
 
-            EnsureDriver().Attach(slotManager);
+            var driver = EnsureDriver();
+            driver.ExcludeEyeBonesFromMotion = _suppressMocapEyeControl;
+            driver.Attach(slotManager);
             AttachFacialIfEnabled(slotManager);
             // roster の空枠は BuildAdapterConfig → SlotCatalogPublisher が空カードとして publish 済み。
             // avatarKey を持つ seed のみ、起動後に assignment を publish して自動割当する（churn なし）。

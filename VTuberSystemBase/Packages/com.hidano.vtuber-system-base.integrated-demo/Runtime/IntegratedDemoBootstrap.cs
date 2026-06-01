@@ -69,6 +69,9 @@ namespace VTuberSystemBase.IntegratedDemo
         [SerializeField, Tooltip("Phase 2: ON にすると AMFI が FacialControllerAttacher を結線し、Active slot の avatar に FacialController を Add + Profile 割当 + Initialize する。表情は演者入力（FacialControl の AdapterBindings）で自走する。Scripting Define AMFI_FACIAL が必要。OFF では Phase 1（表示 + VMC mocap のみ）と同一挙動。")]
         private bool _amfiEnableFacial;
 
+        [SerializeField, Tooltip("ON にすると VMC(全身 mocap)が送る目線(LeftEye/RightEye)ボーンの適用を打ち消し、目線を FacialControl の gaze 等に委ねる。VMC の目線と FacialControl の目線が競合する場合に使う。")]
+        private bool _amfiSuppressMocapEyeControl;
+
         private CoreIpcBusProvider? _busProvider;
         private RacMainOutputAdapterHost? _racHost;
         private AmfiCompositionRoot? _amfiRoot;
@@ -414,6 +417,7 @@ namespace VTuberSystemBase.IntegratedDemo
                     coreIpcBusProviderBehaviour: _busProvider,
                     autoStart: false,
                     enableFacial: _amfiEnableFacial,
+                    suppressMocapEyeControl: _amfiSuppressMocapEyeControl,
                     seedSlots: _amfiSeedSlots);
                 _amfiRoot.OverrideServices(
                     dispatcher: dispatcher,

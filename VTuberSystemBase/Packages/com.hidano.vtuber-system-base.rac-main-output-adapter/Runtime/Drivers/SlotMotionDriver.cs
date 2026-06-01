@@ -21,6 +21,15 @@ namespace VTuberSystemBase.RacMainOutputAdapter.Drivers
         internal int ApplyAttemptCount { get; private set; }
         internal bool HasPipeline(string slotId) => _pipelines.ContainsKey(slotId);
 
+        /// <summary>
+        /// true のとき、MoCap フレーム適用時に LeftEye/RightEye ボーンの書き込みを打ち消す
+        /// （Apply 前の localRotation を保存し、Apply 後に復元する）。
+        /// VMC など全身ソースが送る目線回転を無効化し、目線を FacialControl の gaze など
+        /// 別系統に委ねるための切替。既定 false（Phase 1 の挙動を変えない）。
+        /// 実行順に依存せず VMC の目ボーン書込のみを無効化できる（Apply 直前値へ巻き戻すため）。
+        /// </summary>
+        public bool ExcludeEyeBonesFromMotion { get; set; }
+
         public void Attach(SlotManager slotManager)
         {
             if (ReferenceEquals(_slotManager, slotManager)) return;
@@ -77,7 +86,18 @@ namespace VTuberSystemBase.RacMainOutputAdapter.Drivers
                 cache.SetSource(source);
                 applier = new HumanoidMotionApplier(slotId);
                 applier.SetAvatar(avatar);
-                _pipelines[slotId] = new Pipeline(cache, applier);
+
+                // 目線除外用に LeftEye/RightEye Transform を解決しておく（無い avatar では null=no-op）。
+                Transform eyeLeft = null;
+                Transform eyeRight = null;
+                var animator = avatar != null ? avatar.GetComponent<Animator>() : null;
+                if (animator != null && animator.isHuman)
+                {
+                    eyeLeft = animator.GetBoneTransform(HumanBodyBones.LeftEye);
+                    eyeRight = animator.GetBoneTransform(HumanBodyBones.RightEye);
+                }
+
+                _pipelines[slotId] = new Pipeline(cache, applier, eyeLeft, eyeRight);
             }
             catch (Exception ex)
             {
@@ -110,8 +130,25 @@ namespace VTuberSystemBase.RacMainOutputAdapter.Drivers
                 var weight = settings.weight;
                 var capturedApplier = pipeline.Applier;
 
+                // 目線を別系統（FacialControl gaze 等）に委ねる場合、Apply 直前の eye localRotation を保存し、
+                // Apply 後に復元して VMC が送る目ボーン回転だけを打ち消す。
+                var suppressEyes = ExcludeEyeBonesFromMotion
+                    && (pipeline.EyeLeft != null || pipeline.EyeRight != null);
+                Quaternion eyeLeftRot = default, eyeRightRot = default;
+                if (suppressEyes)
+                {
+                    if (pipeline.EyeLeft != null) eyeLeftRot = pipeline.EyeLeft.localRotation;
+                    if (pipeline.EyeRight != null) eyeRightRot = pipeline.EyeRight.localRotation;
+                }
+
                 ApplyAttemptCount++;
                 _slotManager.ApplyWithFallback(slotId, () => capturedApplier.Apply(frame, weight, settings));
+
+                if (suppressEyes)
+                {
+                    if (pipeline.EyeLeft != null) pipeline.EyeLeft.localRotation = eyeLeftRot;
+                    if (pipeline.EyeRight != null) pipeline.EyeRight.localRotation = eyeRightRot;
+                }
             }
         }
 
@@ -140,14 +177,18 @@ namespace VTuberSystemBase.RacMainOutputAdapter.Drivers
 
         private readonly struct Pipeline : IDisposable
         {
-            public Pipeline(MotionCache cache, HumanoidMotionApplier applier)
+            public Pipeline(MotionCache cache, HumanoidMotionApplier applier, Transform eyeLeft, Transform eyeRight)
             {
                 Cache = cache;
                 Applier = applier;
+                EyeLeft = eyeLeft;
+                EyeRight = eyeRight;
             }
 
             public MotionCache Cache { get; }
             public HumanoidMotionApplier Applier { get; }
+            public Transform EyeLeft { get; }
+            public Transform EyeRight { get; }
 
             public void Dispose()
             {
