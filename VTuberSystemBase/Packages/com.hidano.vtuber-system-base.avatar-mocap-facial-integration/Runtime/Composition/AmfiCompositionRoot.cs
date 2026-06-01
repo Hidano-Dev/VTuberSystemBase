@@ -1,6 +1,9 @@
 using System;
+using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 using VTuberSystemBase.AvatarMocapFacialIntegration.Catalog;
+using VTuberSystemBase.CharacterSelectionTab.Contracts;
 using VTuberSystemBase.AvatarMocapFacialIntegration.Mocap;
 using VTuberSystemBase.AvatarMocapFacialIntegration.Resolution;
 using VTuberSystemBase.CoreIpc.Abstractions;
@@ -29,6 +32,10 @@ namespace VTuberSystemBase.AvatarMocapFacialIntegration.Composition
         [Header("AMFI")]
         [SerializeField] private AvatarCatalog _avatarCatalog;
         [SerializeField] private SlotMotionDriver _slotMotionDriver;
+
+        [Header("Slot Seeding")]
+        [SerializeField, Tooltip("起動時に AddSlotAsync で初期割当するスロット roster。RAC は空スロット概念を持たないため、ここで slotId→avatarKey を宣言して具現化する。空のときは何も seed しない（従来どおり slots=0 で起動）。")]
+        private List<AmfiSlotSeed> _seedSlots = new();
 
         [Header("Output Renderer Shell")]
         [SerializeField] private OutputSceneBootstrapper _outputSceneBootstrapper;
@@ -63,7 +70,8 @@ namespace VTuberSystemBase.AvatarMocapFacialIntegration.Composition
             OutputSceneBootstrapper outputSceneBootstrapper = null,
             MonoBehaviour coreIpcBusProviderBehaviour = null,
             bool? autoStart = null,
-            bool? enableFacial = null)
+            bool? enableFacial = null,
+            IReadOnlyList<AmfiSlotSeed> seedSlots = null)
         {
             _avatarCatalog = avatarCatalog ?? _avatarCatalog;
             _outputSceneBootstrapper = outputSceneBootstrapper ?? _outputSceneBootstrapper;
@@ -76,6 +84,11 @@ namespace VTuberSystemBase.AvatarMocapFacialIntegration.Composition
             if (enableFacial.HasValue)
             {
                 _enableFacial = enableFacial.Value;
+            }
+
+            if (seedSlots != null)
+            {
+                _seedSlots = new List<AmfiSlotSeed>(seedSlots);
             }
         }
 
@@ -145,7 +158,7 @@ namespace VTuberSystemBase.AvatarMocapFacialIntegration.Composition
             var schemaProvider = new InMemoryAvatarSchemaProvider(_avatarCatalog);
             var mocapFactory = new VmcMoCapSourceConfigFactory();
 
-            _bootstrapper = new RacMainOutputAdapterBootstrapper();
+            _bootstrapper = new RacMainOutputAdapterBootstrapper(BuildAdapterConfig());
             _bootstrapper.OverrideServices(
                 dispatcher: dispatcher,
                 sceneRoots: _injectedSceneRoots ?? ResolveSceneRoots(),
@@ -168,7 +181,81 @@ namespace VTuberSystemBase.AvatarMocapFacialIntegration.Composition
 
             EnsureDriver().Attach(slotManager);
             AttachFacialIfEnabled(slotManager);
+            // roster の空枠は BuildAdapterConfig → SlotCatalogPublisher が空カードとして publish 済み。
+            // avatarKey を持つ seed のみ、起動後に assignment を publish して自動割当する（churn なし）。
+            if (Application.isPlaying)
+            {
+                StartCoroutine(PublishSeedAssignments(messageSink, logger));
+            }
             _started = true;
+        }
+
+        /// <summary>
+        /// <see cref="_seedSlots"/> を RAC アダプタの roster（常設の空カード）に変換した config を組む。
+        /// roster slotId は <see cref="SlotCatalogPublisher"/> が空カードとして publish し、Bootstrapper が
+        /// assignment/command ハンドラを事前登録するため、空枠への割当が churn なしで成立する。
+        /// </summary>
+        private RacMainOutputAdapterConfig BuildAdapterConfig()
+        {
+            if (_seedSlots == null || _seedSlots.Count == 0)
+            {
+                return new RacMainOutputAdapterConfig();
+            }
+
+            var roster = new List<SlotRosterEntry>(_seedSlots.Count);
+            var seen = new HashSet<string>(StringComparer.Ordinal);
+            foreach (var seed in _seedSlots)
+            {
+                if (seed == null) continue;
+                var slotId = seed.SlotId;
+                if (string.IsNullOrWhiteSpace(slotId)) continue;
+                if (!seen.Add(slotId)) continue;
+                roster.Add(new SlotRosterEntry(slotId, seed.DisplayName));
+            }
+
+            return new RacMainOutputAdapterConfig { InitialSlotRoster = roster };
+        }
+
+        /// <summary>
+        /// avatarKey を持つ seed について、起動後に <c>slot/{id}/assignment</c> を publish して既定アバターを
+        /// 自動割当する。roster slot は SlotManager 未登録のため applier は AddSlotAsync を 1 回だけ実行し
+        /// （Remove→Add の churn なし）、UI カードも assignment echo で「割当済み」へ正しく遷移する。
+        /// catalog（roster の空カード）が UI へ届いてから assignment が処理されるよう数フレーム待つ。
+        /// avatarKey 未設定の seed は空枠のまま（オペレーターが手動割当する）。
+        /// </summary>
+        private IEnumerator PublishSeedAssignments(IAdapterMessageSink messageSink, IDiagnosticsLogger logger)
+        {
+            if (_seedSlots == null || _seedSlots.Count == 0 || messageSink == null) yield break;
+
+            // IPC inbound bridge / UI 購読 / 初回 catalog flush が立ち上がるのを待つ。
+            yield return null;
+            yield return null;
+
+            foreach (var seed in _seedSlots)
+            {
+                if (seed == null) continue;
+                var slotId = seed.SlotId;
+                var avatarKey = seed.AvatarKey;
+                if (string.IsNullOrWhiteSpace(slotId) || string.IsNullOrWhiteSpace(avatarKey)) continue;
+
+                try
+                {
+                    messageSink.PublishState(
+                        CharacterTopics.SlotAssignment(slotId),
+                        new SlotAssignmentPayload { AvatarKey = avatarKey });
+                    logger.Log(
+                        AdapterLogLevel.Info,
+                        AdapterLogCategories.Bootstrap,
+                        $"AmfiCompositionRoot published seed assignment slot '{slotId}' avatar '{avatarKey}'.");
+                }
+                catch (Exception ex)
+                {
+                    logger.Log(
+                        AdapterLogLevel.Warning,
+                        AdapterLogCategories.Bootstrap,
+                        $"AmfiCompositionRoot seed assignment publish for slot '{slotId}' threw: {ex.Message}");
+                }
+            }
         }
 
         public void Shutdown()

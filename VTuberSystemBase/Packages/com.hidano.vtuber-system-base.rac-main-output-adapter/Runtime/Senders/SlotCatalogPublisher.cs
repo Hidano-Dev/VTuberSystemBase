@@ -18,6 +18,7 @@ namespace VTuberSystemBase.RacMainOutputAdapter.Senders
         private readonly SlotManager _slotManager;
         private readonly PendingPublishQueue _pendingQueue;
         private readonly IDiagnosticsLogger _logger;
+        private readonly IReadOnlyList<Bootstrapper.SlotRosterEntry> _roster;
 
         private IDisposable _subscription;
         private readonly HashSet<string> _knownSlotIds = new();
@@ -36,12 +37,14 @@ namespace VTuberSystemBase.RacMainOutputAdapter.Senders
             IAdapterMessageSink sink,
             SlotManager slotManager,
             PendingPublishQueue pendingQueue,
-            IDiagnosticsLogger logger)
+            IDiagnosticsLogger logger,
+            IReadOnlyList<Bootstrapper.SlotRosterEntry> roster = null)
         {
             _sink = sink ?? throw new ArgumentNullException(nameof(sink));
             _slotManager = slotManager ?? throw new ArgumentNullException(nameof(slotManager));
             _pendingQueue = pendingQueue ?? throw new ArgumentNullException(nameof(pendingQueue));
             _logger = logger ?? new UnityConsoleDiagnosticsLogger();
+            _roster = roster;
         }
 
         /// <summary><see cref="SlotManager.OnSlotStateChanged"/> 購読開始。</summary>
@@ -59,17 +62,42 @@ namespace VTuberSystemBase.RacMainOutputAdapter.Senders
             try
             {
                 var slots = _slotManager.GetSlots();
-                var entries = new List<SlotCatalogEntry>(slots.Count);
+                var entries = new List<SlotCatalogEntry>(slots.Count + (_roster?.Count ?? 0));
+                var includedIds = new HashSet<string>(StringComparer.Ordinal);
+                var order = 0;
+
+                // 1) roster を常設カード（空枠 or Active 昇格）として先頭に並べる。
+                //    DisplayName は roster 側を優先し、Active 化で displayName が slotId に
+                //    上書きされても「Player 1」等の安定したカード名を保つ。
+                if (_roster != null)
+                {
+                    for (int i = 0; i < _roster.Count; i++)
+                    {
+                        var r = _roster[i];
+                        if (string.IsNullOrEmpty(r.SlotId)) continue;
+                        if (!includedIds.Add(r.SlotId)) continue;
+                        entries.Add(new SlotCatalogEntry
+                        {
+                            SlotId = r.SlotId,
+                            DisplayName = string.IsNullOrEmpty(r.DisplayName) ? r.SlotId : r.DisplayName,
+                            OrderHint = order++,
+                        });
+                    }
+                }
+
+                // 2) roster に無い Active スロットを追記する。
                 for (int i = 0; i < slots.Count; i++)
                 {
                     var h = slots[i];
+                    if (!includedIds.Add(h.SlotId)) continue;
                     entries.Add(new SlotCatalogEntry
                     {
                         SlotId = h.SlotId,
                         DisplayName = h.DisplayName,
-                        OrderHint = i,
+                        OrderHint = order++,
                     });
                 }
+
                 sink.PublishState(CharacterTopics.SlotsCatalog, new SlotCatalogPayload { Slots = entries });
                 _logger.Log(AdapterLogLevel.Debug, AdapterLogCategories.Catalog,
                     $"slots/catalog publish count={entries.Count}");

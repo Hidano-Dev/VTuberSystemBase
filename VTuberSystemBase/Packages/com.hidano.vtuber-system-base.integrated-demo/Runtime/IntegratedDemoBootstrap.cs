@@ -1,6 +1,7 @@
 #nullable enable
 using System;
 using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 using VTuberSystemBase.AvatarMocapFacialIntegration.Catalog;
 using VTuberSystemBase.AvatarMocapFacialIntegration.Composition;
@@ -61,6 +62,9 @@ namespace VTuberSystemBase.IntegratedDemo
 
         [SerializeField, Tooltip("When true, IntegratedDemo starts AMFI instead of the legacy RAC Host if an AMFI AvatarCatalog is assigned.")]
         private bool _preferAmfiWhenConfigured = true;
+
+        [SerializeField, Tooltip("起動時に AMFI が AddSlotAsync で初期割当するスロット roster（slotId→avatarKey）。RAC は空スロットを持たないため、ここで宣言したスロットだけが Character タブにカード表示され、以後 UI から再割当/Reset できる。空のときは slots=0 で起動。")]
+        private List<AmfiSlotSeed> _amfiSeedSlots = new();
 
         private CoreIpcBusProvider? _busProvider;
         private RacMainOutputAdapterHost? _racHost;
@@ -405,7 +409,8 @@ namespace VTuberSystemBase.IntegratedDemo
                     avatarCatalog: _amfiAvatarCatalog,
                     outputSceneBootstrapper: _outputSceneBootstrapper,
                     coreIpcBusProviderBehaviour: _busProvider,
-                    autoStart: false);
+                    autoStart: false,
+                    seedSlots: _amfiSeedSlots);
                 _amfiRoot.OverrideServices(
                     dispatcher: dispatcher,
                     sceneRoots: roots,

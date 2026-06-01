@@ -210,6 +210,10 @@ MonoBehaviour:
   _outputSceneBootstrapper: {fileID: 1421610337}
   _amfiAvatarCatalog: {fileID: 11400000, guid: 90cccb59d29fe6d45a972cfd7dd73c7c, type: 2}
   _preferAmfiWhenConfigured: 1
+  _amfiSeedSlots:
+  - _slotId: slot-01
+    _avatarKey: kizuna-ai-kamatte
+    _displayName: Player 1
 --- !u!114 &1421610337
 MonoBehaviour:
   m_ObjectHideFlags: 0

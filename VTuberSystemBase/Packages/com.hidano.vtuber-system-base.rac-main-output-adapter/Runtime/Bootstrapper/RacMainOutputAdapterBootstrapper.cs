@@ -127,7 +127,7 @@ namespace VTuberSystemBase.RacMainOutputAdapter.Bootstrapper
             _statusPublisher = new SlotStatusPublisher(_messageSink, _clock, _logger);
             _errorTranslator = new SlotErrorTranslator(_messageSink, errorChannel, _statusPublisher, _config, _logger);
             _pendingQueue = new PendingPublishQueue(_config.PendingPublishQueueCapacity, _logger);
-            _slotCatalogPublisher = new SlotCatalogPublisher(_messageSink, _slotManager, _pendingQueue, _logger);
+            _slotCatalogPublisher = new SlotCatalogPublisher(_messageSink, _slotManager, _pendingQueue, _logger, _config.InitialSlotRoster);
             _avatarCatalogPublisher = new AvatarCatalogPublisher(_messageSink, _keyResolver, _pendingQueue, _logger);
 
             // Step 5: 受信層
@@ -166,6 +166,20 @@ namespace VTuberSystemBase.RacMainOutputAdapter.Bootstrapper
             {
                 _assignmentApplier.RegisterDynamic(handle.SlotId);
                 _commandApplier.RegisterDynamic(handle.SlotId);
+            }
+
+            // roster の空枠スロットにもハンドラを事前登録する。これにより「空枠への初回 assignment」が
+            // SlotManager 未登録状態に届き、applier が Remove→Add の churn なしで AddSlotAsync 一回だけ実行する
+            // （空スロット概念を持たない RAC の制約を、アダプタ層の roster で吸収する）。
+            if (_config.InitialSlotRoster != null)
+            {
+                for (int i = 0; i < _config.InitialSlotRoster.Count; i++)
+                {
+                    var slotId = _config.InitialSlotRoster[i].SlotId;
+                    if (string.IsNullOrEmpty(slotId)) continue;
+                    _assignmentApplier.RegisterDynamic(slotId);
+                    _commandApplier.RegisterDynamic(slotId);
+                }
             }
             // 既存 Avatar に対して schema responder の動的登録
             foreach (var entry in _keyResolver.AvatarKeys)
