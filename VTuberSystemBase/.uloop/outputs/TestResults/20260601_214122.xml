@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-16"?>
+<test-run id="2" testcasecount="3" result="Failed" total="3" passed="2" failed="1" skipped="0" start-time="2026-06-01 12:41:22" end-time="2026-06-01 12:41:22" duration="0.116">
+  <test-suite type="TestSuite" name="VTuberSystemBase" fullname="VTuberSystemBase" result="Failed" start-time="2026-06-01 12:41:22" end-time="2026-06-01 12:41:22" duration="0.116" total="3" passed="2" failed="1" skipped="0">
+    <test-suite type="TestSuite" name="VTuberSystemBase.RacMainOutputAdapter.Tests.Runtime.dll" fullname="D:/Personal/Repositries/VTuberSystemBase/VTuberSystemBase/Library/ScriptAssemblies/VTuberSystemBase.RacMainOutputAdapter.Tests.Runtime.dll" result="Failed" start-time="2026-06-01 12:41:22" end-time="2026-06-01 12:41:22" duration="0.049" total="3" passed="2" failed="1" skipped="0">
+      <test-suite type="TestSuite" name="VTuberSystemBase" fullname="VTuberSystemBase" result="Failed" start-time="2026-06-01 12:41:22" end-time="2026-06-01 12:41:22" duration="0.038" total="3" passed="2" failed="1" skipped="0">
+        <test-suite type="TestSuite" name="RacMainOutputAdapter" fullname="VTuberSystemBase.RacMainOutputAdapter" result="Failed" start-time="2026-06-01 12:41:22" end-time="2026-06-01 12:41:22" duration="0.029" total="3" passed="2" failed="1" skipped="0">
+          <test-suite type="TestSuite" name="Tests" fullname="VTuberSystemBase.RacMainOutputAdapter.Tests" result="Failed" start-time="2026-06-01 12:41:22" end-time="2026-06-01 12:41:22" duration="0.020" total="3" passed="2" failed="1" skipped="0">
+            <test-suite type="TestSuite" name="Integration" fullname="VTuberSystemBase.RacMainOutputAdapter.Tests.Integration" result="Failed" start-time="2026-06-01 12:41:22" end-time="2026-06-01 12:41:22" duration="0.011" total="3" passed="2" failed="1" skipped="0">
+              <test-suite type="VTuberSystemBase.RacMainOutputAdapter.Tests.Integration.RosterSeedingTests" name="RosterSeedingTests" fullname="VTuberSystemBase.RacMainOutputAdapter.Tests.Integration.RosterSeedingTests" result="Failed" start-time="2026-06-01 12:41:22" end-time="2026-06-01 12:41:22" duration="0.008" total="3" passed="2" failed="1" skipped="0">
+                <test-case name="Assignment_ToRosterSlot_CreatesSlotFresh_NoChurn" fullname="VTuberSystemBase.RacMainOutputAdapter.Tests.Integration.RosterSeedingTests.Assignment_ToRosterSlot_CreatesSlotFresh_NoChurn" result="Passed" start-time="2026-06-01 12:41:22" end-time="2026-06-01 12:41:22" duration="0.005" />
+                <test-case name="Roster_PreRegistersAssignmentHandlers_WithoutCreatingSlotManagerSlots" fullname="VTuberSystemBase.RacMainOutputAdapter.Tests.Integration.RosterSeedingTests.Roster_PreRegistersAssignmentHandlers_WithoutCreatingSlotManagerSlots" result="Failed" start-time="2026-06-01 12:41:22" end-time="2026-06-01 12:41:22" duration="0.000">
+                  <failure>
+                    <message>  Expected: True
+  But was:  False
+</message>
+                    <stack-trace>at VTuberSystemBase.RacMainOutputAdapter.Tests.Integration.RosterSeedingTests.Roster_PreRegistersAssignmentHandlers_WithoutCreatingSlotManagerSlots () [0x00020] in .\Packages\com.hidano.vtuber-system-base.rac-main-output-adapter\Tests\Runtime\Integration\RosterSeedingTests.cs:106
+</stack-trace>
+                  </failure>
+                </test-case>
+                <test-case name="Roster_PublishesEmptyCardsInCatalog_WithRosterDisplayNames" fullname="VTuberSystemBase.RacMainOutputAdapter.Tests.Integration.RosterSeedingTests.Roster_PublishesEmptyCardsInCatalog_WithRosterDisplayNames" result="Passed" start-time="2026-06-01 12:41:22" end-time="2026-06-01 12:41:22" duration="0.000" />
+              </test-suite>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>
