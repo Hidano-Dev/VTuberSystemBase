@@ -1,73 +1,76 @@
-# セッション引き継ぎノート
+# セッション引き継ぎノート — avatar-mocap-facial-integration
 
-「Spout にメイン出力が出ない（OBS が真っ黒）」を根本原因まで掘り、URP 有効化＋RT 経路への本番改修で**ディスプレイ非依存の Spout 出力を成立させた**セッション。最終的に OBS で青空＋テストキューブの目視確認まで完了。
+avatar-mocap-facial-integration の **Phase 1（avatar 表示 + VMC 全身 mocap）を実機で完了**させたセッション。次は **Phase 2（FacialControl 演者自走表情 / タスク 11.x）** に着手する。
 
 ## ◯ 今回やったこと
 
-- **根本原因特定**: プロジェクトは URP 前提（`DefaultCameraFactory` が出力カメラに `UniversalAdditionalCameraData` を明示付与、URP 17.3.0 + GlobalSettings + VolumeProfile 導入済み）なのに **URP RenderPipelineAsset 本体が未作成・未割当** → 実行時 Built-in にフォールバック → URP前提カメラが描画できず Spout 黒、と判明。
-- **URP 有効化**: ユーザが menu で正規 URP アセット（`Assets/Settings/New Universal Render Pipeline Asset.asset` + Renderer）を生成し、`Project Settings > Graphics` の `GraphicsSettings.defaultRenderPipeline` に割当（恒久設定なので Editor の標準フローで行う）。RenderGraph エラー（`null resource index`）消滅、カメラが正常描画するようになった（Game ビューで青空＋キューブ確認）。
-- **第2の罠を特定**: URP 経路の SpoutSender は `CaptureMethod.Camera`＋`CameraCaptureBridge`。これは「カメラが実描画したときだけ発火」するため、`targetDisplay=1`（Display2）+ Editor 単一ディスプレイだとカメラが描画されず Spout 黒。ユーザが Game ビューを Display 2 表示にした瞬間に Spout に絵が出て確定。
-- **本番改修（RT 経路）**: `RuntimeDisplaySelectorRoutingService.Activate` を「出力カメラの `targetTexture` を専用 RenderTexture(既定1920x1080) に張り替え → RDS の `AssignRenderTextureToDisplay`（Texture モード）で Spout 送出」に変更。カメラが Display 表示状態に依存せず毎フレーム描画される＝**ディスプレイ非依存**。Editor でも standalone 単一画面でも出る。
-- **テスト更新・全パス**: output-renderer-shell EditMode 78/78、PlayMode RDS routing 4/4。
-- **検証用ツール追加**: `UiApiDebugHub.InjectSpoutTestContent()` / `RemoveSpoutTestContent()`（VtsApiDebug ボタン「Spout 検証」）。PlayMode 中に背景 Skybox＋テストキューブを一時注入。
-- **OBS 目視確認完了**: Play → 注入 → OBS の `RuntimeDisplaySelector_Display_1` に青空＋黄キューブが、**Display 2 表示に切り替えず**映ることを確認。
+- `/kiro:validate-impl avatar-mocap-facial-integration` → **GO（条件付き・Critical ゼロ）**
+- tasks.md を実態同期（コード実装タスク + タスク 8/8.1/8.2 を `[x]`）
+- 自動テスト全緑: adapter EditMode 2 / PlayMode 52、AMFI EditMode 14 / PlayMode 7
+- KizunaAI VRM（`Assets/KizunaAI/KizunaAI_KAMATTE/KizunaAI_KAMATTE.prefab`、isHuman=True/SMR16/BlendShape105）で **表示 + VMagicMirror VMC 全身追従**を実機確認（タスク 8 完了）
+- **空スロット問題をアダプタの roster 機構で根治**（後述）+ roster 専用テスト 3 件追加
+- VMC 不達を切り分け → 原因は **VMagicMirror の送信先 IP 誤り**。127.0.0.1 修正で全身追従成立
 
 ## ◯ 決定事項
 
-- **メイン出力 Spout は RT 経路（カメラ→専用RT→SpoutSender Texture モード）に統一**。camera-capture（CameraCaptureBridge）は Editor/standalone でディスプレイ表示依存になるため不採用。
-- RT 解像度は `DisplayRoutingConfig.OutputResolution`（既定 1920x1080）。RT は `RuntimeDisplaySelectorRoutingService` が所有し Dispose/fallback/解像度変更時に解放。
-- 検証は **ReadPixels ではなく uloop screenshot / OBS** で行う（URP RenderGraph 下では ReadPixels がカメラ描画 RT を正しく読めない）。
-- URP アセットは **Editor の Create > Rendering > URP Asset で正規生成**する（プログラム生成は不可、下記）。
-- 自動コミットフックが動作中（把握済み）。本作業は随時 auto-commit 済み。`Assets/Scenes/MainDemo.unity`（出力専用・SkinProfile=null）が auto-commit で削除されたが**復元不要**と確認済み。
+- 構成は Option C（新規 AMFI パッケージ + 既存 rac-main-output-adapter に最小追加）継続
+- **roster 機構**: RAC `SlotManager` は「空スロット」を持てない（生成=割当）ため、アダプタ層に空 roster を追加。`RacMainOutputAdapterConfig.InitialSlotRoster`(`SlotRosterEntry`) → `SlotCatalogPublisher` が「空カード ∪ Active」をマージ publish + Bootstrapper が roster slotId に assignment/command ハンドラ事前登録。空枠への割当が **churn なし単一 AddSlotAsync** で成立
+- AMFI 起動条件: `IntegratedDemoBootstrap._amfiAvatarCatalog`(SerializeField) に AvatarCatalog を割当てると `UseAmfiRacPath=true` で AMFI 経路（空なら従来 Host にデグレード）
+- seed: `IntegratedDemoBootstrap._amfiSeedSlots`(`AmfiSlotSeed{slotId,avatarKey,displayName}`) → AMFI が roster 化。avatarKey 付きは起動後 `PublishSeedAssignments` で自動割当（Play 即表示）、空は手動割当用の空枠
+- MainDemo シーンの `IntegratedDemoRoot` に catalog + seed `slot-01→kizuna-ai-kamatte("Player 1")` 設定・保存済み
+- 検証用作成アセット: `Assets/AMFI/KizunaAI_AvatarCatalog.asset`
+- メイン出力は RT→Spout（前セッション確定）。アバター実体確認は **Scene ビュー**（Game ビュー=オペレータ UI のみ）
 
 ## ◯ 捨てた選択肢と理由
 
-- **URP アセットのプログラム生成**（`UniversalRenderPipelineAsset.Create` + 素の `UniversalRendererData`）→ 却下。Unity6/URP17 では RenderGraph 必須リソースを満たせず不完全になり `Render Graph Execution error: null resource index` でカメラが描画しなくなる。menu 生成が正解。
-- **camera-capture のまま targetDisplay を 0 にする/Display2 を表示し続ける** → 却下。standalone 単一画面で破綻、Editor 運用も非現実的。RT 経路がディスプレイ非依存で確実。
-- **「ReadPixels で黒だからカメラが描画していない」という判断** → 一時誤認。readback 自体は正常（GL.Clear 赤は読める）だが、URP RenderGraph のカメラ描画 RT は ReadPixels で空に見えることがある。スクショで青空＋キューブを確認して覆した。
-- **何度も PlayMode 出入り＋compile を重ねた汚染セッションの読み** → 信用しない。`scene.name==""` 等の異常値はクラッシュ寸前の半壊状態由来だった。クリーンに Play し直して再確認するのが正。
-- **SpoutSender を実行時に Camera→Texture へ手動切替** → 却下。KlakSpout は Texture 切替時に `CameraCaptureBridge` のアクションを外さず、残留アクションが画面/RTを黒くする。最初から Texture 経路（`AssignRenderTextureToDisplay`）で組む。
+- **Option A（AMFI が `SlotManager.AddSlotAsync` を直接駆動して seed）**: applier が既存 Active スロットへの assignment で Remove→Add churn → その瞬間 catalog から slot が消え UI の `AssignedAvatarKey` が prune される → カードが「(empty)」のまま。UI の AssignedAvatarKey は `slot/{id}/assignment`→`ApplyAssignment` のみで埋まる（status echo/catalog では埋まらない）ため却下
+- **option A ハイブリッド（seed 後に assignment publish）**: 同じ churn で UI が壊れ却下 → roster 機構に決定
+- **VMC 受信側の IPv4/IPv6 を疑う**: uOSC は `IPv6Any + IPv6Only=0` dual-stack で IPv4 も受信可、受信スレッドも継続ポーリング = 受信側は正常。原因は送信側 IP 誤りだった
 
 ## ◯ ハマりどころ
 
-- `Application.isPlaying=false`/Editor 未起動を見落として PlayMode 前提コードを空振り。Play 状態を毎回確認。
-- 一連の強制レンダリング検証中に **Editor がクラッシュ**（再起動後はクリーンに再現確認した）。
-- uloop `execute-dynamic-code` の長尺 C# は PowerShell 5.1 の二重引用符分割で失敗 → **node 直 argv 方式**（`process.execPath` で `cli.bundle.cjs` を `shell:false` + argv 配列起動、コードは temp ファイル経由で `--code` に単一要素渡し）で回避。
-- dynamic code は `System.Type.GetType` / `Assembly.GetType` が Restricted で禁止 → concrete 型直参照（`typeof(Klak.Spout.SpoutSender)` 等）＋取得済みインスタンスへの reflection で回避。
-- `UnityEngine.Object` は自動 using 解決の曖昧参照（CS0104）回避のため完全修飾必須。
+- **uloop run-tests はファイル編集直後だと旧アセンブリで走る**ことがある → 編集後は必ず `uloop compile` を挟む（roster テストが一度これで誤 fail）
+- `execute-dynamic-code` は `Type.GetType` が Restricted で禁止 → 型は直接参照。`-ExecutionPolicy Bypass` も拒否 → スクリプトは `& script.ps1` で直呼び
+- Editor は `D:\UnityEditors\6000.3.10f1`（Hub 既定パスに無い）。起動は `scripts/launch-unity.ps1`
+- `uloop screenshot --capture-mode rendering` は稀に空配列 → リトライ
+- Addressables 未設定エラー（thumbnail / RuntimeData null）は既知の非致命（AMFI は Addressables 非依存で無関係）
 
 ## ◯ 学び
 
-- **「使われていない実装は結線漏れを疑う」**が再び的中（URP 一式は導入済みでパイプラインアセットの割当だけ欠けていた）。
-- **URP では targetTexture を持つカメラだけが Display 非依存で確実に描画される**。Spout/オフスクリーン出力は targetTexture 方式が堅牢。
-- URP RenderGraph 下の検証は **目視（スクショ/OBS）が最も信頼できる**。ReadPixels は当てにならない。
-- 長時間 PlayMode をいじり倒すとセッション状態が壊れる。**疑わしい結果はクリーンな再起動で再確認**。
+- **VMC が動かないときの切り分け**: 稼働中の `uOSC.uOscServer.onDataReceived` に listener を足して `VMC_RX` をログ観測すれば、「未到達=送信側」か「到達したが適用不可=受信側」を即判定できる
+- ボーン駆動確認は `Animator.GetBoneTransform(RightUpperArm 等).localRotation` を t0/t1/t2 サンプルし差分を見る
+- 「空スロット↔割当」のような UI/ドメイン間モデル不一致は、コア（RAC）を触らずアダプタ層の roster で吸収できた
 
-## ◯ 次にやること（優先度順）
+## ◯ 次にやること（Phase 2 / 優先度順）
 
-1. **【将来作業・当面スコープ外】Addressables コンテンツビルド**: アバター/ステージ catalog が空（`RuntimeData is null` / `Library/com.unity.addressables/aa/Windows/settings.json` 無効）。ただしこれは**設計上の想定内ログで graceful skip される**（Sample README §トラブルシュート「無視可・実害なし」）。Addressables ビルドが必要になるのは**実 avatar/stage prefab を IPC 経由で OBS に出す段階に入ったときのみ**。現フェーズ（Spout 出力経路の成立）では不要のため当面着手しない。
-2. **出力カメラの clearFlags 既定**: 現状 `SolidColor` 黒。VTuber 用途では Skybox かクロマキー色が妥当か検討（`DefaultCameraFactory`）。
-3. **`DisplayRoutingConfig.OutputResolution` の Inspector 公開**: 現状コード既定 1920x1080 のみ。`OutputSceneBootstrapper` に SerializeField を追加して可変にするか検討。
-4. RT 経路の standalone 実機確認（物理出力なし＋OBS Spout で実運用想定）。
+1. **【最優先・切り分け】KizunaAI VRM で FacialControl が動くか確認**: FacialControl は現状 **FBX 前提（VRM 今後）**。VRM(BlendShape 105 あり)で `FacialController` が動くか、`FacialCharacterProfileSO` の BlendShape マッピングが要るか先に検証。動かない場合は Phase 2 の対象アバターを再検討
+2. **Facial 有効化の配線**: 現状 `IntegratedDemoBootstrap` は `enableFacial` 未指定（=false）。**`_enableFacial` を ON にする配線（SerializeField 追加 + ConfigureDependencies 受け渡し）が未実装**。seed と同パターンで追加要。ON にすると `AmfiCompositionRoot._enableFacial` → `ReflectionFacialAttacherBridge` 経由で `FacialControllerAttacher.Attach(slotManager, catalog)` が呼ばれる
+3. **タスク 11.1**: `FacialCharacterProfileSO` 作成（AdapterBindings = OSC ポート/ARKit/uLipSync 既定値）→ `Assets/AMFI/KizunaAI_AvatarCatalog.asset` の該当エントリの弱型 `_facialProfile` に割当（`as FacialCharacterProfileSO` で解決）
+4. **タスク 11.2**: 演者入力（OSC/ARKit・uLipSync・InputSystem）で表情が切り替わることを Scene/Spout(OBS) で実機確認
+5. 完了後 tasks.md の 9〜11 系チェック更新 + `/kiro:validate-impl` 再実行
 
 ## ◯ 関連ファイル
 
-### 本番（今回変更）
-- `Packages/com.hidano.vtuber-system-base.output-renderer-shell/Runtime/Display/RuntimeDisplaySelectorRoutingService.cs`（RT 経路実装＋bridge に `AssignRenderTextureToDisplay` 追加＋RT ライフサイクル）
-- `Packages/com.hidano.vtuber-system-base.output-renderer-shell/Runtime/Abstractions/DisplayRoutingConfig.cs`（`OutputResolution` 追加）
-- `ProjectSettings/GraphicsSettings.asset`（defaultRenderPipeline = URP）
-- `Assets/Settings/New Universal Render Pipeline Asset.asset`(+ Renderer)（ユーザ生成・割当）
+### 仕様
+- `.kiro/specs/avatar-mocap-facial-integration/{requirements,design,tasks}.md`, `spec.json`
 
-### テスト（今回更新）
-- `Packages/.../output-renderer-shell/Tests/EditMode/RuntimeDisplaySelectorRoutingServiceTests.cs`
-- `Packages/.../output-renderer-shell/Tests/EditMode/Fakes/FakeRuntimeDisplaySelectorBridge.cs`
+### AMFI パッケージ（今回変更）
+- `Packages/com.hidano.vtuber-system-base.avatar-mocap-facial-integration/Runtime/Composition/AmfiCompositionRoot.cs`（roster→config の `BuildAdapterConfig`、`PublishSeedAssignments`、`_enableFacial`、`ReflectionFacialAttacherBridge`）
+- `.../Runtime/Composition/AmfiSlotSeed.cs`（今回追加）
+- `.../Facial/FacialControllerAttacher.cs`（**Phase 2 本体**、`AMFI_FACIAL` defineConstraints・既に有効）
+- `.../Runtime/Catalog/AvatarCatalog.cs` / `AvatarCatalogEntryAsset.cs`（`_facialProfile` 弱型 = Phase 2 で使用）
 
-### Editor ツール（VtsApiDebug、Editor 専用）
-- `Assets/DevTools/UiApiDebug/UiApiDebugHub.Urp.cs`（`DumpRenderPipeline` / `InjectSpoutTestContent` / `RemoveSpoutTestContent`）
-- `Assets/DevTools/UiApiDebug/UiApiDebugWindow.cs`（URP 設定・Spout 検証ボタン）
-- `Assets/DevTools/UiApiDebug/VtsApiDebug.asmdef`（`Unity.RenderPipelines.Universal.Runtime` 参照追加）
+### アダプタ roster（今回変更）
+- `Packages/com.hidano.vtuber-system-base.rac-main-output-adapter/Runtime/Bootstrapper/RacMainOutputAdapterConfig.cs`（`SlotRosterEntry`/`InitialSlotRoster`）
+- `.../Runtime/Bootstrapper/RacMainOutputAdapterBootstrapper.cs`（roster ハンドラ事前登録）
+- `.../Runtime/Senders/SlotCatalogPublisher.cs`（roster マージ publish）
+- `.../Tests/Runtime/Integration/RosterSeedingTests.cs`（今回追加・PlayMode 3 件）
+
+### 統合・シーン・アセット
+- `Packages/com.hidano.vtuber-system-base.integrated-demo/Runtime/IntegratedDemoBootstrap.cs`（`_amfiAvatarCatalog` / `_amfiSeedSlots` / `EnsureAmfiRootAfterBusReady`）
+- `Assets/Samples/VTuberSystemBase Integrated Demo/0.1.0/Integrated Demo Scene Walkthrough/MainDemo.unity`
+- `Assets/AMFI/KizunaAI_AvatarCatalog.asset`, `Assets/KizunaAI/KizunaAI_KAMATTE/KizunaAI_KAMATTE.prefab`
 
 ### 環境
-- Unity `6000.3.10f1` / URP 17.3.0 / Klak Spout 2.0.6 / RuntimeDisplaySelector 0.1.1。
-- 検証シーン: `Assets/Samples/VTuberSystemBase Integrated Demo/0.1.0/Integrated Demo Scene Walkthrough/MainDemo.unity`（統合版。出力専用 `Assets/Scenes/MainDemo.unity` は削除済み）。
-- 検証手順: Play → `Tools/Hidano/VTuberSystem/Debug/VTS API Debug` → 「Spout 検証 > テスト用コンテンツ注入」→ OBS の Spout Source `RuntimeDisplaySelector_Display_1` を確認（Display2 表示への切替不要）。
+- Unity `6000.3.10f1` / URP 17.3.0。Editor 実体 `D:\UnityEditors\6000.3.10f1`、起動 `scripts/launch-unity.ps1`
+- VMC: VMagicMirror → `127.0.0.1:39539`（送信先 IP は 127.0.0.1 必須）。受信は AMFI 経路で無改修 OK

@@ -15,5 +15,5 @@ MonoBehaviour:
   _entries:
   - _avatarKey: kizuna-ai-kamatte
     _displayName: Kizuna AI KAMATTE
-    _avatarPrefab: {fileID: 1733641570739332700, guid: 178bc8d267439d348a07483e27b33543, type: 3}
+    _avatarPrefab: {fileID: -1728013695380148634, guid: c5d94ab680f3cf54daa4312fa4907cf6, type: 3}
     _facialProfile: {fileID: 0}
