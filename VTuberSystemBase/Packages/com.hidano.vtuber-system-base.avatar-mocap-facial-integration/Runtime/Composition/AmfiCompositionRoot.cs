@@ -192,6 +192,7 @@ namespace VTuberSystemBase.AvatarMocapFacialIntegration.Composition
             driver.ExcludeEyeBonesFromMotion = _suppressMocapEyeControl;
             driver.Attach(slotManager);
             AttachFacialIfEnabled(slotManager);
+            EnsureAudioListenerForFacial();
             // roster の空枠は BuildAdapterConfig → SlotCatalogPublisher が空カードとして publish 済み。
             // avatarKey を持つ seed のみ、起動後に assignment を publish して自動割当する（churn なし）。
             if (Application.isPlaying)
@@ -355,6 +356,26 @@ namespace VTuberSystemBase.AvatarMocapFacialIntegration.Composition
             }
 
             return _slotMotionDriver;
+        }
+
+        /// <summary>
+        /// uLipSync は AudioSource の <c>OnAudioFilterRead</c> でマイク入力を解析するが、これはシーンに
+        /// AudioListener が 1 つも無いと発火しない（マイクは録れているのに解析へサンプルが渡らず volume=0 になる）。
+        /// メイン出力が RT/Spout 中心のシーンには AudioListener が無いことがあるため、facial 有効かつ
+        /// 既存 AudioListener が無い場合のみ 1 つ追加する（複数 AudioListener 警告を避けるため存在時は何もしない）。
+        /// </summary>
+        private void EnsureAudioListenerForFacial()
+        {
+            if (!_enableFacial) return;
+
+            var listeners = FindObjectsByType<AudioListener>(FindObjectsSortMode.None);
+            if (listeners != null && listeners.Length > 0) return;
+
+            gameObject.AddComponent<AudioListener>();
+            Debug.Log(
+                "[AmfiCompositionRoot] No AudioListener in scene; added one on AmfiCompositionRoot so uLipSync "
+                + "(OnAudioFilterRead) receives microphone audio. NOTE: with a listener the mic AudioSource is audible; "
+                + "use headphones or route the uLipSync AudioSource to a muted AudioMixerGroup to avoid feedback.");
         }
 
         private void AttachFacialIfEnabled(SlotManager slotManager)

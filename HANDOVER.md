@@ -21,7 +21,7 @@ avatar-mocap-facial-integration の **Phase 2（FacialControl 演者自走表情
 
 ## ◯ 次にやること（優先度順）
 
-1. **【ユーザー必須】uLipSync を実マイクで確認**: 配線は完了（slots a/i/u/e/o + lipsync 層 `ulipsync:a..o` + phoneme A/I/U/E/O→lip_*）。ただし **マイクデバイス未選択（`Device ''` で未解決、ログにエラー）**。マイク（AG06/AG03 等は列挙済）を `LipSyncDeviceStore` で選択 → 発話で口形 a/i/u/e/o が動くか確認。デバイス選択 UI は FacialControl の Inspector / uLipSync 側ツールを参照。
+1. **【ユーザー必須】uLipSync を実マイクで確認**: 配線・デバイス選択（AG06/AG03、PlayerPrefs 保存済）・AudioListener 不在問題まで解決済。**残るは発話で口形 a/i/u/e/o が動くかの最終確認のみ**。`uLipSync.result.rawVolume` はフル音量で 1e-3（ノイズフロア）まで来ているので、発話で volume/phoneme が上がるはず。⚠フィードバック注意: AudioListener 追加で mic 音がスピーカーに出る（uLipSync は出力をゼロ化しない）。mute/volume/AudioListener.volume は**解析も殺す**ので不可。ヘッドホン運用 or ミュート AudioMixerGroup を uLipSync の AudioSource.outputAudioMixerGroup に割当 or uLipSync 後段に出力ゼロ化 MonoBehaviour を足す（未実装、要望あれば対応）。
 2. **【ユーザー必須】VMC 全身 mocap の再確認**: 本セッションは VMagicMirror 未送信のため body 追従は未確認。`UpdateType=Update` 変更は body pipeline（SlotMotionDriver/HumanoidMotionApplier、LateUpdate）と独立で neutral 想定だが、127.0.0.1:39539 送信で表情と全身が同時に動くこと + 髪 springBone が動くことを実機確認。
 3. **`/kiro:validate-impl avatar-mocap-facial-integration` 再実行**（任意）: Phase 2 完了の最終検証。uLipSync/VMC のユーザー確認待ちは既知の残として扱う。
 4. （任意）他経路: ARKit/PerfectSync OSC は KizunaAI の ARKit 52 種 BlendShape（index 53-104、`facial_bs.eyeBlinkLeft` 等）に直結可能。README 手順に沿って AdapterBinding を追加。
